@@ -4,9 +4,7 @@ extends RefCounted
 enum Day {
 	MONDAY,
 	TUESDAY,
-	WEDNESDAY,
-	THURSDAY,
-	FRIDAY
+	WEDNESDAY
 }
 
 enum Shift {
@@ -71,7 +69,7 @@ func count_bad_shifts() -> int:
 
 
 func advance_day() -> bool:
-	if current_day == Day.FRIDAY:
+	if current_day == Day.WEDNESDAY:
 		return false
 
 	current_day = (current_day + 1) as Day

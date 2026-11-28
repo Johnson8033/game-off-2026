@@ -110,21 +110,26 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 8
 
-[node name="PortraitGridContainer" type="GridContainer" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer" unique_id=976885912]
+[node name="PortraitArea" type="Control" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer" unique_id=1069275706]
 layout_mode = 2
 size_flags_vertical = 3
-columns = 5
 
-[node name="LeftmostPosition" type="Control" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/PortraitGridContainer" unique_id=2133006512]
-layout_mode = 2
+[node name="LeftmostPosition" type="Control" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/PortraitArea" unique_id=2133006512]
+layout_mode = 1
+anchor_right = 0.2
+anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("3_37jfs")
-container_ids = PackedStringArray("1")
+container_ids = PackedStringArray("leftmost")
+size_mode = 0
 metadata/_custom_type_script = "uid://d0ptqnbudhkyj"
 
-[node name="LeftPosition" type="Control" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/PortraitGridContainer" unique_id=751367774]
-layout_mode = 2
+[node name="LeftPosition" type="Control" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/PortraitArea" unique_id=751367774]
+layout_mode = 1
+anchor_left = 0.2
+anchor_right = 0.4
+anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("3_37jfs")
@@ -132,16 +137,23 @@ container_ids = PackedStringArray("left")
 size_mode = 0
 metadata/_custom_type_script = "uid://d0ptqnbudhkyj"
 
-[node name="CenterPosition" type="Control" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/PortraitGridContainer" unique_id=644033780]
-layout_mode = 2
+[node name="CenterPosition" type="Control" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/PortraitArea" unique_id=644033780]
+layout_mode = 1
+anchor_left = 0.4
+anchor_right = 0.6
+anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("3_37jfs")
-container_ids = PackedStringArray("1")
+container_ids = PackedStringArray("center")
+size_mode = 0
 metadata/_custom_type_script = "uid://d0ptqnbudhkyj"
 
-[node name="RightPosition" type="Control" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/PortraitGridContainer" unique_id=638361624]
-layout_mode = 2
+[node name="RightPosition" type="Control" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/PortraitArea" unique_id=638361624]
+layout_mode = 1
+anchor_left = 0.6
+anchor_right = 0.8
+anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("3_37jfs")
@@ -149,12 +161,16 @@ container_ids = PackedStringArray("right")
 size_mode = 0
 metadata/_custom_type_script = "uid://d0ptqnbudhkyj"
 
-[node name="RightmostPosition" type="Control" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/PortraitGridContainer" unique_id=1916962560]
-layout_mode = 2
+[node name="RightmostPosition" type="Control" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/PortraitArea" unique_id=1916962560]
+layout_mode = 1
+anchor_left = 0.8
+anchor_right = 1.0
+anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("3_37jfs")
-container_ids = PackedStringArray("1")
+container_ids = PackedStringArray("rightmost")
+size_mode = 0
 metadata/_custom_type_script = "uid://d0ptqnbudhkyj"
 
 [node name="DialogueBox" type="PanelContainer" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer" unique_id=452072679]
