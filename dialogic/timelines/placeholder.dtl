@@ -1,15 +1,1 @@
-join roy left
-join cordelle right
-
-if Game.has_worked_together("roy", "cordelle"):
-	game: TEST - They have worked together before.
-else:
-	game: TEST - They have never worked together.
-
-if Game.count_employee_shifts("roy") == 1:
-	game: TEST - Roy has completed exactly one shift.
-
-if Game.has_worked_together("roy", "cordelle", "monday", "day"):
-	game: TEST - They worked together on Monday morning.
-
-[signal arg="shift_good"]
+This shift's dialogue has not been implemented yet.
