@@ -6,30 +6,34 @@
 .
 ├── addons/
 │   └── dialogic/                  # Dialogic plugin
+├── assets/
+│   └── character art/            # Character artwork
 ├── dialogic/
-│   ├── characters/                # Character definitions (.dch)
-│   └── timelines/                 # Dialogue scripts (.dtl)
+│   ├── characters/               # Character definitions (.dch)
+│   ├── styles/                   # Dialogic style resources
+│   └── timelines/                # Dialogue scripts (.dtl)
 │       ├── monday/
 │       │   ├── day/
 │       │   └── night/
-│       └── placeholder.dtl        # Fallback for missing dialogue
+│       └── placeholder.dtl       # Fallback for missing dialogue
 ├── scenes/
 │   ├── main_menu.tscn
-│   ├── game.tscn                  # Parent of the gameplay screens
+│   ├── game.tscn                 # Parent of the gameplay screens
 │   ├── scheduling_screen.tscn
-│   ├── shift_screen.tscn          # CCTV and dialogue
+│   ├── shift_screen.tscn         # CCTV and dialogue
 │   └── ending_screen.tscn
 ├── scripts/
-│   ├── main_menu.gd               # Menu navigation
-│   ├── game.gd                    # Game flow and screen transitions
-│   ├── game_state.gd              # Schedule, progression and shift history
-│   ├── scheduling_screen.gd       # Employee selection and preview
-│   ├── shift_screen.gd            # Timeline loading and outcome signals
-│   ├── ending_screen.gd           # Ending results and restart
-│   ├── employee.gd                # Employee enum and Dialogic IDs
-│   └── employee_button.gd         # Employee ID assigned to each button
-├── project.godot
-└── export_presets.cfg             # Web export settings
+│   ├── main_menu.gd              # Menu navigation
+│   ├── game.gd                   # Game flow and dialogue queries
+│   ├── game_state.gd             # Schedule, progression and shift history
+│   ├── scheduling_screen.gd      # Employee selection and preview
+│   ├── shift_screen.gd           # Timeline loading and outcome signals
+│   ├── ending_screen.gd          # Ending results and restart
+│   ├── employee.gd               # Employee enum and Dialogic IDs
+│   └── employee_button.gd        # Employee ID assigned to each button
+├── icon.svg                      # Project icon
+├── project.godot                 # Godot project configuration
+└── export_presets.cfg            # Web export settings
 ```
 
 ## How it works
