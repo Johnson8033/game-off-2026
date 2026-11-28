@@ -4,9 +4,7 @@ extends RefCounted
 enum Day {
 	MONDAY,
 	TUESDAY,
-	WEDNESDAY,
-	THURSDAY,
-	FRIDAY
+	WEDNESDAY
 }
 
 enum Shift {
@@ -71,7 +69,7 @@ func count_bad_shifts() -> int:
 
 
 func advance_day() -> bool:
-	if current_day == Day.FRIDAY:
+	if current_day == Day.WEDNESDAY:
 		return false
 
 	current_day = (current_day + 1) as Day
@@ -81,3 +79,34 @@ func advance_day() -> bool:
 	night_employees.clear()
 
 	return true
+
+
+func count_matching_shifts(
+	employees: Array[Employee.Id],
+	day: int = -1,
+	shift: int = -1,
+	outcome: int = -1
+) -> int:
+	var count := 0
+
+	for result in shift_history:
+		if day != -1 and result["day"] != day:
+			continue
+
+		if shift != -1 and result["shift"] != shift:
+			continue
+
+		if outcome != -1 and result["outcome"] != outcome:
+			continue
+
+		var matches := true
+
+		for employee in employees:
+			if employee not in result["employees"]:
+				matches = false
+				break
+
+		if matches:
+			count += 1
+
+	return count

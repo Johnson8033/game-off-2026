@@ -18,7 +18,7 @@ func configure(game_state: GameState) -> void:
 	var unknown := game_state.shift_history.size() - good - bad
 
 	if unknown > 0:
-		title_label.text = "Week Complete"
+		title_label.text = "All Shifts Completed"
 	elif good > bad:
 		title_label.text = "Good Ending"
 	else:

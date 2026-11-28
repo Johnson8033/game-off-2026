@@ -75,6 +75,96 @@ func _on_shift_completed(
 		_finish_game()
 
 
+func _count_history(
+	employees: Array[String],
+	day: String = "",
+	shift: String = "",
+	outcome: String = ""
+) -> int:
+	var employee_ids: Array[Employee.Id] = []
+
+	for employee in employees:
+		var id: Variant = Employee.DIALOGIC_IDS.find_key(
+			employee.to_lower()
+		)
+
+		if id == null:
+			push_warning("Invalid employee ID: " + employee)
+			return 0
+
+		if id in employee_ids:
+			push_warning("Duplicate employee in history query.")
+			return 0
+
+		employee_ids.append(id as Employee.Id)
+
+	var day_id: int = GameState.Day.get(day.to_upper(), -1)
+	var shift_id: int = GameState.Shift.get(shift.to_upper(), -1)
+	var outcome_id: int = GameState.ShiftOutcome.get(
+		outcome.to_upper(), -1
+	)
+
+	if (
+		(day != "" and day_id == -1)
+		or (shift != "" and shift_id == -1)
+		or (outcome != "" and outcome_id == -1)
+	):
+		push_warning("Invalid shift history filter.")
+		return 0
+
+	return game_state.count_matching_shifts(
+		employee_ids,
+		day_id,
+		shift_id,
+		outcome_id
+	)
+
+
+func count_shifts_together(
+	first: String,
+	second: String,
+	day: String = "",
+	shift: String = "",
+	outcome: String = ""
+) -> int:
+	return _count_history(
+		[first, second],
+		day,
+		shift,
+		outcome
+	)
+
+
+func has_worked_together(
+	first: String,
+	second: String,
+	day: String = "",
+	shift: String = "",
+	outcome: String = ""
+) -> bool:
+	return count_shifts_together(
+		first,
+		second,
+		day,
+		shift,
+		outcome
+	) > 0
+
+
+func count_employee_shifts(
+	employee: String,
+	outcome: String = "",
+	day: String = "",
+	shift: String = ""
+) -> int:
+	return _count_history(
+		[employee],
+		day,
+		shift,
+		outcome
+	)
+
+
 func _finish_game() -> void:
 	shift_screen.hide()
 	ending_screen.configure(game_state)
