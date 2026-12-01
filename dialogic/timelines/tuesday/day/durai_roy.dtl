@@ -1,0 +1,46 @@
+join durai left
+join roy right
+
+durai: Hey, Roy!
+durai: Roy!
+durai: ROY!
+durai: HEY ROY!
+roy: Mm yeah hi. What do you want?
+durai: Sorry I'm a little late, just reading over my notes for today...
+durai: See, the clearance sale is this afternoon.
+roy: Okay.
+durai: ...
+durai: It's a big time for Breadsworth. He'll be giving it his absolute best out there!
+roy: Alright...
+durai: So... I'm gonna head out, and start advertising the clearance sale.
+roy: Cool. Sounds good. Yep yep yep.
+durai: Okay.
+game: time passes
+durai: THE CLEARANCE SALE REMINDS ME OF MY HOME VILLAGE IN SAVINGSLAND? WHY DID I LEAVE? WELL, IT'S A PRETTY LONG STORY...
+roy: ...
+join customer center
+game: A customer enters.
+customer: Hey, is the sale still on? Mr Breadsworth said that I have to get these reduced items.
+game: There are now two customers.
+customer: I'm really worried about missing the sale, can I buy your entire stock of these small jars of pesto?
+game: There are now three customers.
+customer: I think if I can't purchase this small bag of bell peppers in the next 10 seconds, I will actually die.
+roy: Okay I can't serve you all at once. Obviously.
+customer: But -
+roy: Just get into a line?
+customer: That's
+roy: Have you never been in a store before?
+roy: Right. Okay...
+roy: Savingsland isn't real, by the way.
+roy: So please don't mention it to me anymore.
+game: There are now two customers.
+roy: Gee, okay. Bye.
+game: time passes
+leave customer
+game: The customers leave.
+durai: WHEW! That was a great show today! I'm really happy with how many people came in.
+durai: I hope you haven't been too busy in here!
+roy: Yeah, I, uh... was. Busy.
+game: Seems like Durai gave it his all, but Roy only did the bare minimum. It averaged out to a good shift.
+
+[signal arg="shift_good"]

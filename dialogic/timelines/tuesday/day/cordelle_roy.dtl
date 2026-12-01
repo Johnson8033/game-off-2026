@@ -1,0 +1,35 @@
+join cordelle left
+join roy right
+
+if not Game.has_worked_together("cordelle", "roy"):
+	cordelle: Hey! You're Roy, right?
+	roy: That's me...
+	cordelle: Um, well, Oleysa left some notes for us to look at... We're meant to run a clearance sale today.
+else:
+	cordelle: Oh, hello again!
+	roy: Hi, Cordelle.
+	cordelle: I think Oleysa said we're running a clearance sale today.
+cordelle: If I take the front desk, and you go outside and set up posters and stuff, I think we could really accomplish something.
+cordelle: ...I kind of want to make Oleysa proud.
+roy: Oh, uh... I guess I can go do that now.
+game: time passes
+cordelle: ...
+cordelle: ...
+cordelle: ...
+game: Roy enters
+roy: Yeah, it's not exactly bustling out there.
+cordelle: You could, like... try and get people to come in?
+roy: Oh, fine.
+game: Roy exits
+roy: Come in, if you want...
+game: time passes
+join customer center
+customer: Hi, just these, please.
+cordelle: Okay, that's great! That'll be £2.99! Cash or card? Card? Okay, fantastic! Thank you and have a nice day!
+cordelle: ...
+cordelle: ...
+roy: Any moment, now. I promise they'll start flooding in. My posters were incredible.
+leave customer
+game: They did not start flooding in. Roy made very little effort at advertising. Bad shift.
+
+[signal arg="shift_bad"]

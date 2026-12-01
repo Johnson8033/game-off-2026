@@ -1,0 +1,25 @@
+join oleysa left
+join roy right
+
+roy: Oh, great... You again.
+oleysa: Hello Roy. We have something important to do today.
+roy: Oh, really?
+oleysa: That's right. We have to run a clearance sale.
+oleysa: So just... sit at the desk. And clearance sell.
+roy: Whatever.
+oleysa: I'll head outside and set up flyers. Just do your job, it's what you get paid for.
+game: time passes
+join customer center
+game: A customer enters.
+roy: ...Thank you for coming.
+leave customer
+game: The customers leave.
+game: Oleysa enters
+oleysa: ...
+roy: Did that really go well? It kind of felt just like a normal shift.
+oleysa: ...
+roy: No clearance sale, or anything...
+oleysa: Yeah, I know, Roy. I was kind of working around you.
+game: There seems to be some tension between Roy and Oleysa. I wonder what it could be? Good shift.
+
+[signal arg="shift_good"]

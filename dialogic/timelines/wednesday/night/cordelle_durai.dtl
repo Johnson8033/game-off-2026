@@ -1,0 +1,30 @@
+join cordelle left
+join durai right
+
+if not Game.has_worked_together("cordelle", "durai"):
+	cordelle: Hey, are you Durai?
+	durai: Yeah, you the new girl?
+	cordelle: In more ways than one!
+else:
+	durai: Hey, girl.
+	cordelle: Funny you say that.
+durai: ...what?
+cordelle: Um, "girl" is my middle name. Bad joke.
+durai: Sheesh, your parents must have hated you.
+cordelle: No, they just wanted to clarify because Cordelle is a unisex name.
+durai: Yeah, but they could have also just not named you Cordelle.
+durai: Okay, maybe not hatred but at best some serious apathy.
+cordelle: You can't just say that to a person, you can't just come up to someone and say "your parents must hate you" !
+join customer center
+game: their conversation devolves into squabbling, and they don't notice when a customer enters
+game: as he nears the counter, he rapidly reaches into his pocket and pulls out a gun. his movements are jerky and unsure - flushed with adrenaline.
+customer: Where's Roy?
+game: Cordelle and Durai are stunted by fear
+durai: He's not working tonight. Look man, I don't want any trouble. Can you put that down?
+customer: You don't want any trouble? Well, let this be a message for Roy.
+game: A bang echoes out, and Cordelle falls to the floor. Durai has no flair for the dramatic, and freezes in place.
+leave customer
+game: The customer leaves.
+game: ... Bad Shift.
+
+[signal arg="shift_bad"]

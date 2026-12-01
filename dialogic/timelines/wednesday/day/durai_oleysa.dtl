@@ -1,0 +1,35 @@
+join durai left
+join oleysa right
+
+oleysa: Good morning Durai. I have some great news!
+oleysa: We are allowed a few hours off from work. We can go into the breakroom and improve our communication skills together.
+durai: Ah! Fantastic!
+durai: Maybe Mr Breadsworth can come too!
+oleysa: Hmm, yeah, maybe! Okay!
+game: in the breakroom
+oleysa: So, I've prepared some activities, which, I think would really be benificial and fulfil what we're here to do...
+durai: OOOHHH! MR BREADSWORTH LOVES ACTIVITIES!
+oleysa: ...
+oleysa: Durai... Could you just calm down.
+durai: HMM!!!! PERHAPS YOU COULD GET THROUGH TO ME BETTER IF YOU IMPROVED YOUR COMMUNICATION SKILLS!
+durai: ISN'T THAT THE POINT OF THIS PARTY?
+oleysa: I suppose it is. The first -
+durai: NYUK NYUK NYUK!
+oleysa: ...Thank you. The first activity I have prepared is a round of trivia.
+oleysa: It's about the store, so it'll be fun but also useful.
+oleysa: How does that sound...
+oleysa: ...
+oleysa: Mr Breadsworth?
+durai: HMM, THAT SOUNDS GREAT!
+oleysa: Oka-
+durai: I REMEMBER A LOT OF TRIVIA ROUNDS FROM WHEN I WAS LIVING IN SAVINGSLAND!
+oleysa: That's great, but-
+durai: MIND IF I EXERCISE MY COMMUNICATION SKILLS BY TELLING YOU ABOUT IT?
+oleysa: I... fine.
+durai: GREAT! IN SAVINGSLAND, TRIVIA IS VERY DIFFERENT TO HERE!
+durai: MOST OF IT IS ABOUT OUR DETAILED AND RICH HISTORY!
+durai: ...WHICH I WILL NOW TELL YOU ABOUT! USING MY COMMUNICATION SKILLS!
+oleysa: Oh my god...
+game: There seemed to be a rift between Durai and Oleysa after the breakroom party. Bad shift.
+
+[signal arg="shift_bad"]

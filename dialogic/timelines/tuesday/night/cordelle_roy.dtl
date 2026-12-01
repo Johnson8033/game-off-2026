@@ -1,0 +1,78 @@
+join cordelle left
+join roy right
+
+if not Game.has_worked_together("cordelle", "roy"):
+	cordelle: Hey!
+	roy: ...Hi.
+	cordelle: Roy?
+	roy: Yep. Cordelle?
+	cordelle: Yep. That's me... Cordelle G. Arielle!
+cordelle: ...
+join customer center
+game: customer appears
+cordelle: Oh, hello! Can I help you?
+customer: Ha, ha ha. You sure can. Hic. Just, uh, these.
+roy: I can handle this one, Cordelle.
+roy: Here, wise guy. You've had enough. Go home.
+customer: Ahahaha. Hic. And what are y-
+roy: Okay thanks buddy. Okay. Thank you. Goodbye.
+leave customer
+roy: ...
+roy: What do you wanna do now?
+if not Game.has_worked_together("cordelle", "roy"):
+	cordelle: Nothing, really...
+	roy: Suit yourself.
+	game: Time passes
+else:
+	cordelle: Well, I wanna ask you stuff. Who are you?
+	cordelle: Oleysa's always staring daggers at you, why is that?
+	cordelle: And Durai acts like you don't exist, what's his problem?
+	cordelle: You seem nice enough to me, is all. Are they just mean?
+	roy: Well, as for "who are you"... I'm Roy.
+	roy: As for Oleysa... Ha. We used to go out.
+	cordelle: Really!?
+	roy: Yep. You were gonna find out sooner or later. It was a little messy when we split, but it was years ago. I think I can just laugh about it now.
+	roy: And Durai's a nice kid, but he doesn't really act like anyone exists. Well, that's not true - he definitely acts like Mr Breadsworth and his savings family are real.
+	cordelle: ...Do you think Durai is any good? Sometimes I walk past him when I'm not working, he really gives it his all...
+	roy: I think his work is a little too political for me. The minute details of the Savingsland government seem to be what interests him most, though.
+	roy: I'm happy for him. I rarely see him without a smile on his face.
+	roy: I used to be like him.
+	cordelle: See, THAT'S what I mean when I ask "who are you"? You "used to be like Durai"? What do you even mean?
+	roy: I mean, I used to have a dream.
+	cordelle: And what would THAT be, you man of mystery?
+	roy: It's so not important. We should be, uh, cleaning these windows, they have some... dirt, on them...
+	cordelle: Come on. What did you wanna do?
+	roy: ...I was going to be a pianist.
+	roy: I used to play a lot. Jazz.
+	roy: It went nowhere though.
+	roy: And now, I mean, who'd buy music from a washed-up looney like me? Who'd even tip me?
+	roy: Nobody, I bet.
+	cordelle: ...I think you should pick it back up.
+	cordelle: I bet you're better than you remember.
+	cordelle: And I think you know I'm right.
+	roy: Maybe you think I know you're right. Doesn't count for much.
+	roy: Now I get to ask you something, though.
+	cordelle: I guess it's only fair... shoot.
+	roy: What's your middle name? You seemed anxious to tell me yesterday.
+	cordelle: Oh, it's... Girl.
+	roy: "Girl"?
+	cordelle: Yeah... My parents had already decided that Cordelle had to be my name, but it's gender neutral.
+	cordelle: They didn't want someone to read my name and think I was a boy, so they made my middle name "Girl".
+	cordelle: It's so dumb...
+	roy: Ha, ha. That's funny.
+	roy: Why'd they choose Cordelle?
+	cordelle: Oh, they used a name generator online. Pretty cutting edge, at the time.
+	roy: Ha ha, ha... That would've been, what. 2007?
+	cordelle: Yeah.
+	roy: Gee, back in 2007... I would've still been working for Tommy X.
+	cordelle: Tommy X? Who -
+join customer center
+customer: Oh, I'm sorry... Can I just get these?
+roy: Of course you can. Cordelle, you can leave early. I think I have this under control.
+cordelle: Oh, okay!
+if Game.has_worked_together("cordelle", "roy"):
+	cordelle: See you soon!
+leave customer
+game: Cordelle and Roy had a nice time together. Good shift.
+
+[signal arg="shift_good"]

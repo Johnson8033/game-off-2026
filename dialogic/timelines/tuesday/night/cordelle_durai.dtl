@@ -1,0 +1,61 @@
+join cordelle left
+join durai right
+
+durai: ...let's go buy BREAD, LET'S go buy bread, let's GO buy bread...
+if Game.has_worked_together("cordelle", "durai"):
+	cordelle: Durai?
+	durai: Yep. I'm heading out to perform.
+	cordelle: Oh, good luck!
+else:
+	cordelle: Um, are you Durai?
+	durai: "Um, um, um", yeah. I'm Durai.
+	durai: You might've seen me outside, I wear the mascot suit, I'm Mr Breadsworth.
+	cordelle: Oh... yeah, I've seen people throw stuff at you. Sorry.
+	durai: You get used to it. I perform more for my soul than for them.
+	cordelle: ...Cool!
+durai: See ya.
+game: time passes
+durai: ...IT SURE MAKES DATING HARD WHEN YOU GREW UP IN SAVINGSLAND... YOU NEVER WANT TO PAY FOR DINNER!
+join customer center
+customer: ...
+cordelle: Oh, hello! Can I help you?
+customer: Ha, ha ha. You sure can. Hic. Just, uh, these.
+customer: And whatever cans you got.
+cordelle: Oh, I'll have to see some ID for that.
+customer: ID, ID, ID... It's here somewhere...
+customer: Oh my god... who's that guy. Hic. Who's that guy. Ahahahaha.
+cordelle: That's Mr Breadsworth. He's from Savingsland.
+customer: Ahahaha, that's incredible. That's so good.
+customer: Ahahahaha.
+leave customer
+game: customer leaves
+join customer center
+customer: Hey man I just wanted to
+customer: Hic
+customer: Say that I'm really loving the show and I'm loving what you're doing. Ahahahaha.
+durai: WOW! THANK YOU, YOU'RE SUCH A KIND MAN!
+customer: Like seriously have people ever. Hic. Come up to you and like
+customer: Hic.
+customer: Oh my god what's that suit made of? It's so warm. Hic.
+durai: SUIT? I DON'T KNOW WHAT YOU MEAN, SIR!
+customer: Ahahahaha. "Don't know what you mean." That's so cool.
+customer: Ahahahaha.
+durai: SIR, I'M TRYING TO TELL PEOPLE ABOUT THE WONDERFUL DEALS INSIDE! PLEASE GIVE ME A LITTLE ROOM!
+customer: Listen. I want this suit.
+durai: HEY-
+cordelle: Oh my god, Durai!
+customer: Aufgh, hic
+durai: YOU GET OFF ME...
+durai: I SAID YOU GET OFF ME!
+cordelle: Wow, I...
+durai: YEAH. YEAH! THAT'S WHAT YOU GET!
+cordelle: ...
+cordelle: I guess he's fine?
+game: passerbies applaud Durai
+durai: THANK YOU! THANK YOU EVERYBODY!
+durai: I COULD NEVER PERFORM THAT WELL PHYSICALLY WITHOUT VITAMIN C, D, E SUPPLEMENTS, AVAILABLE INSIDE FOR A REDUCED PRICE!
+durai: THANK YOU!
+leave customer
+game: We sold a lot of vitamin supplements that night. Cordelle called the drunk guy an ambulance, but he just got up and wandered away. Good shift.
+
+[signal arg="shift_good"]

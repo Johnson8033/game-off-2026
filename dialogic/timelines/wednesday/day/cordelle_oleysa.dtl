@@ -1,0 +1,42 @@
+join cordelle left
+join oleysa right
+
+game: Cordelle enters
+oleysa: Good morning Cordelle. I have some great news!
+oleysa: We are allowed a few hours off from work. We can go into the breakroom and improve our communication skills together.
+cordelle: Oh, um, great!
+if not Game.has_worked_together("cordelle", "oleysa"):
+	cordelle: And you're... Oleysa?
+	oleysa: Yes! That's a great way to start what is sure to be a very educational day.
+game: in the breakroom
+cordelle: ...
+oleysa: It's alright if you don't really know what to say.
+if not Game.has_worked_together("cordelle", "oleysa"):
+	cordelle: I mean, I don't really know enough about you to ask anything...
+else:
+	cordelle: I mean, I already know you...
+oleysa: No, I mean it's alright because I've prepared activities!
+oleysa: Activity one - trivia!
+cordelle: Oh, I'm pretty good at these.
+oleysa: What is our best selling product in the grocery aisle?
+cordelle: ...
+cordelle: ...Carrots?
+oleysa: That is correct. Next:
+oleysa: Which of our employees wears a mascot suit and goes outside and does freeform improv?
+if not Game.has_worked_together("cordelle", "durai"):
+	cordelle: I mean, I've never met him, but it's Durai, right?
+else:
+	cordelle: ...it's obviously Durai...
+oleysa: Correct! Congratulations, you win!
+oleysa: Activity 2! Who can tidy up the breakroom the fastest?
+cordelle: ...Okay, I'll do it...
+game: time passes
+cordelle: What next?
+oleysa: Activity 3!
+oleysa: Who can get back to work the quickest?
+cordelle: ...fine...
+game: cordelle leaves
+oleysa: ...Yayyyy!!
+game: There seemed to be a rift between Cordelle and Oleysa after the breakroom party. Bad shift.
+
+[signal arg="shift_bad"]

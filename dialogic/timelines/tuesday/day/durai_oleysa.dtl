@@ -1,0 +1,39 @@
+join durai left
+join oleysa right
+
+oleysa: ...
+durai: Sorry I'm a little late, just reading over my notes for today...
+durai: Oh. Hi Oleysa.
+oleysa: Hi. Today we're doing something very important and new.
+oleysa: We're running a clearance sale.
+if not Game.has_worked_together("durai", "oleysa"):
+	oleysa: Is there anything you could do?
+else:
+	if Game.has_worked_together("durai", "oleysa", "monday", "day"):
+		oleysa: I'm sorry I was rude to you yesterday.
+	oleysa: You must give your absolute best performance. We really have a chance to make this the best day in the store's history.
+durai: Oh! Well, I could... prepare a little substory for Mr Breadsworth. Maybe he has a chance to get home and see his family if enough people buy stuff today.
+oleysa: I love the emotional angle of that. It is sure to work.
+oleysa: I'll be in here handling the store, so you'll have to go and advertise the sale outside.
+durai: I... I'll do my best to make you proud!
+game: time passes
+durai: AND, LADIES AND GENTLEMEN... THIS... WAS THE FIRST TIME MR BREADSWORTH FELT A GLIMMER OF HOPE IN OVER 20 YEARS!
+durai: YOU SIMPLY MUST ENTER AND PURCHASE THESE GOODS AT REDUCED PRICES SUCH THAT I MAY BE ABLE TO RETURN TO SAVINGSLAND AND SEE MY FAMILY!
+oleysa: Very good, Durai... Now go in for the kill...!
+durai: I'M BEGGING YOU! IF YOU DECIDE TO IGNORE ME, IT COULD RUIN MY LIFE!
+durai: SNIFFLE, SNIFFLE... BOO HOO HOO HOO!
+join customer center
+game: A customer enters.
+customer: I was truly moved by the plight of Mr Breadsworth and the people of Savingsland.
+customer: Can I sponsor his journey back home?
+oleysa: Yes. If you purchase £50 or more worth of items in a single transaction, the Savingsland Spirits may allow him to see his family.
+game: time passes
+durai: ...
+game: Durai enters
+durai: Wow-wee... I really gave it everything. Did it work?
+oleysa: It did. We moved a lot of products today.
+oleysa: Thanks, Durai.
+leave customer
+game: Durai and Oleysa make a pretty good team. Good shift.
+
+[signal arg="shift_good"]

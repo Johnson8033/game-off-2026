@@ -1,0 +1,42 @@
+join durai left
+join roy right
+
+durai: Hey, Roy. Hope you don't mind if I run some lines tonight.
+roy: If it makes you happy.
+durai: It does.
+durai: …
+durai: You know, I'd really appreciate it if you were a bit more positive about my craft, okay? I try really hard.
+durai: Like, I'm destined for stardom and none of you guys seem to care - not even one bit!
+roy: Hey, hey. Calm down -  we do care. Oleysa is always talking about how you increase sales.
+roy: Cordelle is such a bright soul that even Breadsworth makes her smile.
+durai: And you?
+roy: And me? Well I can appreciate someone being brave enough to chase their dreams. Heck, I wish I was.
+durai: ...you... have dreams? You?
+roy: And what's that supposed to mean? Of course I have dreams.
+durai: ... You say that like it's obvious.
+roy: I mean, most people know and understand that other people have dreams. Its called being a considerate human being.
+if Game.has_worked_together("durai", "roy"):
+	roy: But I guess you're a star, not a human, so I can let it slide.
+join customer center
+game: customer enters
+game: he lingers in the doorway momentarily, with barely noticeable anxious twitches
+game: he approaches the counter with a brutish confidence and stomach-turning smirk
+customer: Roy..... Nice to see you again. Thomas has been wondering about you.
+roy: ... Can I get you anything, Sir?
+customer: Sticking to the script, eh? hahahah eh. Funny, you address me with such respect now.
+durai: And who do you think you are?
+durai: So much attitude
+roy: Look, Thomas already has everything he needs from me. Why are you here?
+customer: What's wrong with wanting? Can't a guy have more than he needs?
+durai: You sound like such a creep.
+roy: Just leave.
+customer: Such a turn in tone! You wound me, Roy.
+durai: Just leave already oh my gosh. We obviously don't want you here.
+customer: No, I won't leave.
+durai: Ugh my genuine gosh what a drag.
+game: In one quick movement, the customer pulls out what registers as a black rectangle on feed and rests it against Roy's head.
+game: Roy tumbles to the ground.
+leave customer
+game: ... Bad Shift.
+
+[signal arg="shift_bad"]
