@@ -10,16 +10,16 @@
 "style": "",
 "suffix": ""
 },
-&"default_portrait": "temp",
+&"default_portrait": "Portrait",
 &"description": "",
 &"display_name": "Durai",
 &"mirror": false,
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
 &"portraits": {
-"temp": {
+"Portrait": {
 "export_overrides": {
-"image": "\"res://assets/character art/placeholder_durai.svg\""
+"image": "\"res://assets/characters/durai.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
@@ -27,5 +27,5 @@
 "scene": ""
 }
 },
-&"scale": 1.0
+&"scale": 5.0
 }

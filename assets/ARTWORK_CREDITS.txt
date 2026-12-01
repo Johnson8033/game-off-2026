@@ -1,0 +1,2 @@
+Character sprites and shop tiles: Kenney (https://kenney.nl), Roguelike Characters, Roguelike Indoors, Roguelike Modern City — CC0 1.0.
+Sprites composed from modular parts and shop background assembled from supplied tiles. Original source licenses in assets/licenses/.

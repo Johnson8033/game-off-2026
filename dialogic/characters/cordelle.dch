@@ -19,7 +19,7 @@
 &"portraits": {
 "Portrait": {
 "export_overrides": {
-"image": "\"res://assets/character art/placeholder_cordelle.svg\""
+"image": "\"res://assets/characters/cordelle.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
@@ -27,5 +27,5 @@
 "scene": ""
 }
 },
-&"scale": 1.0
+&"scale": 5.0
 }
