@@ -21,9 +21,9 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=420553]
-custom_minimum_size = Vector2(480, 0)
+custom_minimum_size = Vector2(600, 0)
 layout_mode = 2
-theme_override_constants/separation = 20
+theme_override_constants/separation = 16
 
 [node name="TitleLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=55301318]
 layout_mode = 2
@@ -34,27 +34,17 @@ horizontal_alignment = 1
 
 [node name="CreditsLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1691274082]
 layout_mode = 2
-text = "Game Design & Programming
-Ander
+theme_override_font_sizes/font_size = 20
+text = "Programming — Ander
+Narrative & Dialogue — Sasha, Daisy, Haajra
+Dialogue Integration & Prototyping — Harry, Kai
+Original Character Artwork — Haajra
 
-Narrative & Dialogue
-Sasha and the writing team
+Special Thanks — Zaccie
+Pixel Art Assets — Kenney (CC0)
 
-Dialogue Integration & Prototyping
-Harry, Kai
-
-Original Character Artwork
-Haajra
-
-Special Thanks
-Zaccie
-
-Pixel Art Assets
-Kenney — kenney.nl (CC0)
-
-Developed using Godot Engine and Dialogic
-
-Made for GitHub Game Off 2026"
+Made with Godot Engine and Dialogic
+GitHub Game Off 2026"
 horizontal_alignment = 1
 
 [node name="HSeparator" type="HSeparator" parent="CenterContainer/VBoxContainer" unique_id=1963133516]
