@@ -297,3 +297,12 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 20
 text = "Start Shift"
 script = ExtResource("7_044k2")
+
+[node name="TipLabel" type="Label" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=2074040998]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4392157, 0.38431373, 0.29803923, 1)
+theme_override_font_sizes/font_size = 16
+text = "Click or press Space to continue dialogue
+Hold Ctrl to skip"
+horizontal_alignment = 1
+autowrap_mode = 3
