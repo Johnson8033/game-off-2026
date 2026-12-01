@@ -23,11 +23,14 @@ durai: Ah! Okay. Loud and clear.
 Durai exits
 durai: NEED SOME HORRIBLE FOOD? HEAD RIGHT THIS WAY! OUR BEER AND COFFEE MIX IS AS CHEAP AS COULD BE!
 oleysa: Durai, no-
-customeroy: Hey, we heard about a beer and coffee cocktail. How much for a party of 5?
+join customer center
+
+customer: Hey, we heard about a beer and coffee cocktail. How much for a party of 5?
 oleysa: ...?
 oleysa: Um, let me just... mix it. Now.
 oleysa: ...
 oleysa: Now, the cocktail is done. It will cost, four...teen. Pounds.
-customeroy: Thanks, lady. Very punk.
+customer: Thanks, lady. Very punk.
+leave customer
 game: Durai's improvised cocktail really moved sales. Good shift.
 [signal arg="shift_good"]
