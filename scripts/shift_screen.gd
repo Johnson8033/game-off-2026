@@ -11,8 +11,9 @@ var outcome: GameState.ShiftOutcome = GameState.ShiftOutcome.UNKNOWN
 @export var time_label: Label
 @export var shift_label: Label
 @export var progress_label: Label
-@export var employees_label: Label
-@export var performance_label: Label
+@export var employee_portraits: Array[TextureRect]
+@export var employee_name_labels: Array[Label]
+@export var performance_label: RichTextLabel
 @export var shop_background: TextureRect
 
 
@@ -108,10 +109,12 @@ func configure(
 		GameState.Day.size()
 	]
 
-	employees_label.text = "%s\n%s" % [
-		ids[0].capitalize(),
-		ids[1].capitalize()
-	]
+	for i in range(2):
+		employee_name_labels[i].text = ids[i].capitalize()
+
+		employee_portraits[i].texture = load(
+			"res://assets/portraits/%s.png" % ids[i]
+		) as Texture2D
 
 	status_label.text = "Ready"
 
@@ -122,8 +125,9 @@ func configure(
 
 func update_performance(good: int, bad: int) -> void:
 	performance_label.text = (
-        "Store Performance\n\nGood shifts: %d\nBad shifts: %d"
-		% [good, bad]
+		"Store Performance\n\n"
+		+ "[color=#27755D]Good shifts: %d[/color]\n" % good
+		+ "[color=#B54D35]Bad shifts: %d[/color]" % bad
 	)
 
 

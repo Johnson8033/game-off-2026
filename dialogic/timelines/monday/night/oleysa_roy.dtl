@@ -14,7 +14,7 @@ oleysa: Hmm. If you could present this to me in writing I'd definitely have a re
 roy: Forget it. You're on for another 2 hours, right?
 oleysa: That's right.
 roy: Fine. See you around.
-Roy leaves
+leave roy
 oleysa: ...
 game: Oleysa kind of moped around after Roy left, and didn't do any work. Bad shift.
 [signal arg="shift_bad"]

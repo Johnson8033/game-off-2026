@@ -20,7 +20,7 @@ corner_radius_top_right = 8
 corner_radius_bottom_right = 8
 corner_radius_bottom_left = 8
 
-[node name="ShiftScreen" type="Control" unique_id=914708762 node_paths=PackedStringArray("status_label", "start_button", "day_label", "time_label", "shift_label", "progress_label", "employees_label", "performance_label", "shop_background")]
+[node name="ShiftScreen" type="Control" unique_id=914708762 node_paths=PackedStringArray("status_label", "start_button", "day_label", "time_label", "shift_label", "progress_label", "employee_portraits", "employee_name_labels", "performance_label", "shop_background")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -35,7 +35,8 @@ day_label = NodePath("MarginContainer/HBoxContainer/ClockPanel/MarginContainer/V
 time_label = NodePath("MarginContainer/HBoxContainer/ClockPanel/MarginContainer/VBoxContainer/TimeLabel")
 shift_label = NodePath("MarginContainer/HBoxContainer/ClockPanel/MarginContainer/VBoxContainer/ShiftLabel")
 progress_label = NodePath("MarginContainer/HBoxContainer/ClockPanel/MarginContainer/VBoxContainer/ProgressLabel")
-employees_label = NodePath("MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/EmployeesLabel")
+employee_portraits = [NodePath("MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee1/Portrait"), NodePath("MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee2/Portrait")]
+employee_name_labels = [NodePath("MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee1/NameLabel"), NodePath("MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee2/Namelabel")]
 performance_label = NodePath("MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/PerformanceLabel")
 shop_background = NodePath("MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/ShopBackground")
 
@@ -271,16 +272,46 @@ theme_override_font_sizes/font_size = 26
 text = "On Duty"
 horizontal_alignment = 1
 
-[node name="EmployeesLabel" type="Label" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=149591676]
+[node name="Employee1" type="HBoxContainer" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=1513661067]
 layout_mode = 2
-theme_override_font_sizes/font_size = 22
+
+[node name="Portrait" type="TextureRect" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee1" unique_id=1194031981]
+texture_filter = 1
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NameLabel" type="Label" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee1" unique_id=1026152470]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+vertical_alignment = 1
+
+[node name="Employee2" type="HBoxContainer" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=688770701]
+layout_mode = 2
+
+[node name="Portrait" type="TextureRect" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee2" unique_id=1802268436]
+texture_filter = 1
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Namelabel" type="Label" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee2" unique_id=1865810002]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+vertical_alignment = 1
 
 [node name="HSeparator" type="HSeparator" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=2080496580]
 layout_mode = 2
 
-[node name="PerformanceLabel" type="Label" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=1135325098]
+[node name="PerformanceLabel" type="RichTextLabel" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=1021652042]
 layout_mode = 2
-theme_override_font_sizes/font_size = 18
+bbcode_enabled = true
+fit_content = true
+scroll_active = false
 
 [node name="HSeparator2" type="HSeparator" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=163035631]
 layout_mode = 2
