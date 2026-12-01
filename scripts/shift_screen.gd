@@ -13,6 +13,7 @@ var outcome: GameState.ShiftOutcome = GameState.ShiftOutcome.UNKNOWN
 @export var progress_label: Label
 @export var employees_label: Label
 @export var performance_label: Label
+@export var shop_background: TextureRect
 
 
 func _ready() -> void:
@@ -94,6 +95,12 @@ func configure(
 
 	time_label.text = (
 		"09:00" if shift == GameState.Shift.DAY else "18:00"
+	)
+	
+	shop_background.self_modulate = (
+		Color.WHITE
+		if shift == GameState.Shift.DAY
+		else Color("#8795B5")
 	)
 
 	progress_label.text = "Day %d / %d" % [

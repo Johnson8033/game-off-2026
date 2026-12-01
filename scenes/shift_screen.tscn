@@ -7,7 +7,7 @@
 [ext_resource type="Script" uid="uid://bak74s0kcr0ao" path="res://addons/dialogic/Modules/Text/node_name_label.gd" id="3_rouil"]
 [ext_resource type="Script" uid="uid://drhfq6rmdeuri" path="res://addons/dialogic/Modules/Text/node_dialog_text.gd" id="4_37jfs"]
 
-[node name="ShiftScreen" type="Control" unique_id=914708762 node_paths=PackedStringArray("status_label", "start_button", "day_label", "time_label", "shift_label", "progress_label", "employees_label", "performance_label")]
+[node name="ShiftScreen" type="Control" unique_id=914708762 node_paths=PackedStringArray("status_label", "start_button", "day_label", "time_label", "shift_label", "progress_label", "employees_label", "performance_label", "shop_background")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -24,6 +24,7 @@ shift_label = NodePath("MarginContainer/HBoxContainer/ClockPanel/MarginContainer
 progress_label = NodePath("MarginContainer/HBoxContainer/ClockPanel/MarginContainer/VBoxContainer/ProgressLabel")
 employees_label = NodePath("MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/EmployeesLabel")
 performance_label = NodePath("MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/PerformanceLabel")
+shop_background = NodePath("MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/ShopBackground")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=291944181]
 layout_mode = 1
@@ -218,6 +219,18 @@ scroll_active = false
 script = ExtResource("4_37jfs")
 textbox_root = NodePath("../../..")
 metadata/_custom_type_script = "uid://drhfq6rmdeuri"
+
+[node name="CameraLabel" type="Label" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent" unique_id=1863206088]
+layout_mode = 1
+offset_left = 12.0
+offset_top = 12.0
+offset_right = 173.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.1882353, 0.23529412, 0.21176471, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 16
+text = "● CAM 01 — LIVE"
 
 [node name="InfoPanel" type="PanelContainer" parent="MarginContainer/HBoxContainer" unique_id=1581364783]
 layout_mode = 2
