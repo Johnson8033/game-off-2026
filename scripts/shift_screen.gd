@@ -132,7 +132,13 @@ func update_performance(good: int, bad: int) -> void:
 
 
 func _on_dialogic_signal(argument: Variant) -> void:
-	match argument:
+	var event := str(argument)
+
+	if event.begins_with("time_"):
+		time_label.text = event.trim_prefix("time_")
+		return
+
+	match event:
 		"shift_good":
 			outcome = GameState.ShiftOutcome.GOOD
 		"shift_bad":

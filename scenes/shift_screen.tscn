@@ -78,7 +78,7 @@ theme_override_font_sizes/font_size = 24
 [node name="ShiftStartLabel" type="Label" parent="MarginContainer/HBoxContainer/ClockPanel/MarginContainer/VBoxContainer" unique_id=53845205]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.4392157, 0.38431373, 0.29803923, 1)
-text = "Shift Start"
+text = "Current Time"
 
 [node name="TimeLabel" type="Label" parent="MarginContainer/HBoxContainer/ClockPanel/MarginContainer/VBoxContainer" unique_id=469111944]
 layout_mode = 2
@@ -330,6 +330,7 @@ text = "Start Shift"
 script = ExtResource("7_044k2")
 
 [node name="TipLabel" type="Label" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=2074040998]
+custom_minimum_size = Vector2(160, 0)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.4392157, 0.38431373, 0.29803923, 1)
 theme_override_font_sizes/font_size = 16
