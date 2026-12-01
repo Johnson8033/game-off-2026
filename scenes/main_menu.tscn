@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c0e61phvjr377"]
 
 [ext_resource type="Script" uid="uid://c3jqsayv8lpqi" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="Script" uid="uid://gmjott8olb3k" path="res://scripts/animated_button.gd" id="2_ekxnf"]
 
 [node name="MainMenu" type="Control" unique_id=1260984845 node_paths=PackedStringArray("play_button", "credits_button", "quit_button")]
 layout_mode = 3
@@ -15,6 +16,7 @@ credits_button = NodePath("CenterContainer/VBoxContainer/CreditsButton")
 quit_button = NodePath("CenterContainer/VBoxContainer/QuitButton")
 
 [node name="Background" type="ColorRect" parent="." unique_id=482353617]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -59,15 +61,18 @@ custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
 text = "Start Game"
+script = ExtResource("2_ekxnf")
 
 [node name="CreditsButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1995405601]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
 text = "Credits"
+script = ExtResource("2_ekxnf")
 
 [node name="QuitButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=502989902]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
 text = "Quit"
+script = ExtResource("2_ekxnf")

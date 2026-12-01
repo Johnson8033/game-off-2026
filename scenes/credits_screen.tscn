@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://1b7xyhu8eii0"]
 
 [ext_resource type="Script" uid="uid://vnppoir1mf8t" path="res://scripts/credits_screen.gd" id="1_8n838"]
+[ext_resource type="Script" uid="uid://gmjott8olb3k" path="res://scripts/animated_button.gd" id="2_wiy8m"]
 
 [node name="CreditsScreen" type="Control" unique_id=1501036866 node_paths=PackedStringArray("back_button")]
 layout_mode = 3
@@ -54,3 +55,4 @@ layout_mode = 2
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 text = "Back to Main Menu"
+script = ExtResource("2_wiy8m")

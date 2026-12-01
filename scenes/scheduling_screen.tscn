@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://bio827w7d0cig"]
 
 [ext_resource type="Script" uid="uid://n1ulnqvvkc05" path="res://scripts/scheduling_screen.gd" id="1_ijjfh"]
-[ext_resource type="Texture2D" uid="uid://oekyipk6g2hb" path="res://assets/characters/roy.png" id="2_71mgc"]
+[ext_resource type="Texture2D" uid="uid://cshnm8g2n508p" path="res://assets/portraits/roy.png" id="2_71mgc"]
 [ext_resource type="Script" uid="uid://bfqo4jb7m4x26" path="res://scripts/employee_button.gd" id="2_a3c1e"]
-[ext_resource type="Texture2D" uid="uid://nwrlux8vnbyl" path="res://assets/characters/cordelle.png" id="4_7evge"]
-[ext_resource type="Texture2D" uid="uid://bb6sbpd0evthk" path="res://assets/characters/oleysa.png" id="5_cposi"]
-[ext_resource type="Texture2D" uid="uid://u2jj8wi53s26" path="res://assets/characters/durai.png" id="6_238vk"]
+[ext_resource type="Texture2D" uid="uid://bnd68402wj88a" path="res://assets/portraits/cordelle.png" id="4_7evge"]
+[ext_resource type="Texture2D" uid="uid://c5iuqrvcnoccc" path="res://assets/portraits/oleysa.png" id="5_cposi"]
+[ext_resource type="Texture2D" uid="uid://b157530ces1as" path="res://assets/portraits/durai.png" id="6_238vk"]
+[ext_resource type="Script" uid="uid://gmjott8olb3k" path="res://scripts/animated_button.gd" id="7_7evge"]
 
 [node name="SchedulingScreen" type="Control" unique_id=731815415 node_paths=PackedStringArray("employee_buttons", "selection_label", "confirm_button", "title_label", "day_employees_label", "night_employees_label")]
 layout_mode = 3
@@ -172,3 +173,4 @@ text = "Selected: 0/2"
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 text = "Confirm Schedule"
+script = ExtResource("7_7evge")
