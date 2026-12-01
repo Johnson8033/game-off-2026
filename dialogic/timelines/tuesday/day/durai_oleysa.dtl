@@ -1,7 +1,9 @@
-join durai left
+
 join oleysa right
 
 oleysa: ...
+[signal arg="time_08:10"]
+join durai left
 durai: Sorry I'm a little late, just reading over my notes for today...
 durai: Oh. Hi Oleysa.
 oleysa: Hi. Today we're doing something very important and new.
@@ -16,7 +18,9 @@ durai: Oh! Well, I could... prepare a little substory for Mr Breadsworth. Maybe 
 oleysa: I love the emotional angle of that. It is sure to work.
 oleysa: I'll be in here handling the store, so you'll have to go and advertise the sale outside.
 durai: I... I'll do my best to make you proud!
+leave durai
 game: time passes
+[signal arg="time_13:00"]
 durai: AND, LADIES AND GENTLEMEN... THIS... WAS THE FIRST TIME MR BREADSWORTH FELT A GLIMMER OF HOPE IN OVER 20 YEARS!
 durai: YOU SIMPLY MUST ENTER AND PURCHASE THESE GOODS AT REDUCED PRICES SUCH THAT I MAY BE ABLE TO RETURN TO SAVINGSLAND AND SEE MY FAMILY!
 oleysa: Very good, Durai... Now go in for the kill...!
@@ -28,8 +32,9 @@ customer: I was truly moved by the plight of Mr Breadsworth and the people of Sa
 customer: Can I sponsor his journey back home?
 oleysa: Yes. If you purchase £50 or more worth of items in a single transaction, the Savingsland Spirits may allow him to see his family.
 game: time passes
+[signal arg="time_15:00"]
 durai: ...
-game: Durai enters
+join durai (Mascot) left
 durai: Wow-wee... I really gave it everything. Did it work?
 oleysa: It did. We moved a lot of products today.
 oleysa: Thanks, Durai.

@@ -1,10 +1,12 @@
-join durai left
+join durai (Mascot) left
 join roy right
 
 durai: ...let's go buy BREAD, LET'S go buy bread, let's GO buy bread...
 roy: Can you keep it down? I'm trying to focus.
 durai: Gee, fine. See you later.
+leave durai
 game: time passes
+[signal arg="time_19:00"]
 durai: ...IT SURE MAKES DATING HARD WHEN YOU GREW UP IN SAVINGSLAND... YOU NEVER WANT TO PAY FOR DINNER!
 join customer center
 customer: ...

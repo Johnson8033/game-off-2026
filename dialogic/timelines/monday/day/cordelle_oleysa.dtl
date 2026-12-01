@@ -1,14 +1,18 @@
-join cordelle left
+
 join oleysa right
 
 oleysa: ...
+[signal arg="time_08:09"]
+join cordelle left
 cordelle: Hi! Hi there.
 oleysa: ...
 cordelle: Sorry I'm so late, it was a...
 cordelle: Um, a real hassle to come in. The trains are...
 cordelle: Sorry, do we clock in in the breakroom?
 oleysa: Yes.
-game: Cordelle leaves and re-enters.
+leave cordelle
+game: Cordelle clocks in.
+join cordelle left
 oleysa: Have you clocked in yet? Yes?
 cordelle: Yeah. The card machine is a little fiddly...
 oleysa: Then that makes... 8 minutes and 48 seconds that you'll have to stay for after 4pm.
@@ -22,7 +26,9 @@ oleysa: Shush. I'll be keeping a close eye on you today, Cordelle. So give your 
 customer: I really just -
 oleysa: Fine, fine! What is it! ...a cheese sandwich?
 oleysa: God, what a pathetic meal. You'd better give exact change.
+leave customer
 game: Some hours pass
+[signal arg="time_16:05"]
 oleysa: Cordelle?
 cordelle: Um, yes, Miss...
 oleysa: Oleysa. I just wanted to say, you did some degree better than I thought you would today.
@@ -30,7 +36,7 @@ oleysa: My watch reads 4:05. You can leave.
 cordelle: But Miss Oleysa, that's 4 minutes early!
 oleysa: I know. Don't remind me.
 oleysa: Good luck tomorrow, Cordelle. Not that you need it.
-leave customer
+leave cordelle
 game: They got along well, and Oleysa managed to herd Cordelle into working. Good shift.
 
 [signal arg="shift_good"]

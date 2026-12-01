@@ -1,4 +1,4 @@
-join durai left
+
 join oleysa right
 
 durai: ...IT SURE MAKES DATING HARD WHEN YOU GREW UP IN SAVINGSLAND... YOU NEVER WANT TO PAY FOR DINNER!
@@ -15,11 +15,11 @@ customer: Ahahaha. Then, hic, I guess I'm out of options.
 customer: Or I could just sit right here until you change your mind.
 customer: Ahahahaha.
 oleysa: ...
-game: Oleysa exits
+leave oleysa
 oleysa: Durai, can you help? There's a guy here refusing to leave.
 durai: Oh, yeah, I can do something about that.
-game: Oleysa enters
-game: Durai enters
+join oleysa right
+join durai (Mascot) left
 durai: HEY THERE BUDDY! MR BREADSWORTH THINKS IT'S ABOUT TIME THAT YOU LEAAAAVE! HA HA HA!
 customer: Oh my god... Mr Breadsworth. Ahahahahaha. I know you.
 customer: You're trying to. Hic. Get back to Savingsland.
@@ -27,11 +27,14 @@ durai: YES! THAT'S TRUE AND THAT'S VERY IMPORTANT. BUT HONESTLY RIGHT NOW THAT'S
 customer: But I heard that you would never give up the fight for. Hic. Savingsland.
 durai: WELL, YES, BUT IT'S ALSO BEEN COVERED IN MY ANTHOLOGY OF WORK THAT...
 game: time passes
+[signal arg="time_20:00"]
 customer: Ahh, I think I get it now. Ahahaha. By staying here I'm reducing savings. So you want me to go. Ahahahaha.
 durai: YES! THAT'S EXACTLY RIGHT. NOW COME WITH MR BREADSWORTH OUTSIDE!
 customer: Okay Mr Breadsworth.
+leave durai
 leave customer
 game: customer leaves
+join durai (Mascot) left
 durai: ...
 durai: I think he was my best audience.
 oleysa: Ugh.

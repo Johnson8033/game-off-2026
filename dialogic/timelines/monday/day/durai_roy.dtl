@@ -1,11 +1,12 @@
-join durai left
+
 join roy right
 
 durai: HEY EVERYBODY! COME INSIDE FOR GREAT DEALS!
 durai: I SEE YOU TRYING TO IGNORE ME, MA'AM! COME IN FOR SOME GREAT DEALS!
 durai: HEY LITTLE GUY! DO YOU LIKE GREAT SAVINGS ON HOUSEHOLD ITEMS? I SURE DO! NYUK NYUK NYUK!
 durai: Oh, christ.
-update durai center
+[signal arg="time_09:00"]
+join durai (Mascot) center
 durai: "Do you like... great savings", eh... "Do you like, deep discounts", I don't know...
 durai: Hey, Roy.
 durai: Roy. Are you Roy? You are Roy, I can recognize your bald spot.
@@ -15,7 +16,8 @@ durai: What? No. All of the acting I do out there, it's all genuine and artistic
 roy: Alright, Durai. You left your notebook in the breakroom. The character "hails from Savingsland", but moved to our world to "spread the joy of lower prices"?
 roy: His backstory sounds pretty monetary. Not exactly Oscar potential.
 durai: ...You'll see.
-update durai left
+[signal arg="time_12:00"]
+leave durai
 durai: OH, OH HO HO! DON'T WANT TO COME IN FOR SOME SAVINGS? THEN YOU'RE PART OF THE PROBLEM!
 durai: YOU THERE, SIR! LET ME TELL YOU ABOUT THE POLITICAL SYSTEM OF SAVINGSLAND... OR, WALK AWAY! SEE YOU SOON! NYUK NYUK NYUK!
 roy: ...

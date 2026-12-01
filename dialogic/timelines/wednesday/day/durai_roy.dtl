@@ -7,12 +7,14 @@ durai: We actually have a corporate party thing today, so we don't have to work.
 durai: We can just hang out in the breakroom.
 roy: Ugh. I guess you can do that if you want.
 game: in the breakroom. Durai is wearing his Mr Breadsworth costume
+update durai (Mascot)
 durai: Come on everybody, let's go buy bread!
 durai: No, ugh...
 join customer center
 customer: Oh! Excuse me, are you open?
 game: at the till
 game: Durai runs inside, takes off the mascot’s head and attempts to throw it on the ground, but it hits Roy’s foot instead.
+update durai (MascotHeadless)
 roy: OW!
 durai: Oh no, I’m so sorry, Roy!
 roy: Durai, just... relax. How many times have I told you to be careful?

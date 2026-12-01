@@ -10,17 +10,22 @@ oleysa: It's a shame... had we met in the morning, we may have gotten to speak t
 oleysa: You'll be restocking the pastries. Go.
 cordelle: Oh! Of course, thank you!
 Time passes
+[signal arg="time_19:00"]
 cordelle: I think I've finished the pastries. What next?
 oleysa: You "think" you've finished?
 oleysa: Let me see...
 oleysa: These should be sorted by best-before date. Go fix it.
 Time passes
+[signal arg="time_20:00"]
 cordelle: *yawn*, the pastries are sorted by best before. Is there anything else to do?
 oleysa: Yes, young lady. We've only just started. We recieved a delivery of refrigerated goods. Go and stock them.
 Time passes
+[signal arg="time_21:00"]
 cordelle: I think it's... all done...
+join customer center
 oleysa: Ah, Cordelle. I was just explaining to this gentleman that we stock newspapers and magazines in the corner, would you mind showing him the way?
 cordelle: ...
 cordelle: Zzz...
+leave customer
 game: It seems like Oleysa pushed Cordelle too hard, and she fell asleep for most of the evening. Bad shift.
 [signal arg="shift_bad"]

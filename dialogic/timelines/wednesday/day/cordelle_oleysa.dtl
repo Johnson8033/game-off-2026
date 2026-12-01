@@ -1,7 +1,7 @@
-join cordelle left
+
 join oleysa right
 
-game: Cordelle enters
+join cordelle left
 oleysa: Good morning Cordelle. I have some great news!
 oleysa: We are allowed a few hours off from work. We can go into the breakroom and improve our communication skills together.
 cordelle: Oh, um, great!
@@ -31,11 +31,12 @@ oleysa: Correct! Congratulations, you win!
 oleysa: Activity 2! Who can tidy up the breakroom the fastest?
 cordelle: ...Okay, I'll do it...
 game: time passes
+[signal arg="time_09:00"]
 cordelle: What next?
 oleysa: Activity 3!
 oleysa: Who can get back to work the quickest?
 cordelle: ...fine...
-game: cordelle leaves
+leave cordelle
 oleysa: ...Yayyyy!!
 game: There seemed to be a rift between Cordelle and Oleysa after the breakroom party. Bad shift.
 

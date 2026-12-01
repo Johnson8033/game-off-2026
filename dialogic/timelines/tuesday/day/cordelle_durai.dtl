@@ -1,6 +1,8 @@
 join cordelle left
-join durai right
 
+
+[signal arg="time_08:10"]
+join durai right
 if Game.has_worked_together("cordelle", "durai"):
 	cordelle: ...Durai?
 else:
@@ -18,7 +20,9 @@ if Game.has_worked_together("cordelle", "durai"):
 	durai: Trust me, you'll feel the benefits. It's a passive boon, like in Pokémon.
 	durai: Have you heard of Pokémon?
 cordelle: ...Great! I think it should all start around 1pm.
+leave durai
 game: time passes
+[signal arg="time_13:00"]
 durai: HEY EVERYBODY! MR. BREADSWORTH WANTS TO TELL YOU SOMETHING IMPORTANT!
 durai: IF YOU DON'T COME IN AND ENJOY THESE SALES, YOU'LL REGRET IT!
 if not Game.has_worked_together("cordelle", "durai"):
@@ -36,6 +40,7 @@ customer: I think if I can't purchase this small bag of bell peppers in the next
 game: More time passes. Cordelle is exhausted.
 durai: HEY EVERYBODY! KEEP COMING IN! YOU WOULDN'T WANT TO DISAPPOINT MR BREADSOWRTH!
 cordelle: Oh my god.
+leave cordelle
 game: Cordelle exits
 cordelle: Durai, can you stop for a second?
 cordelle: We're the only ones on the clock today. There are too many customers for me to serve by myself.
@@ -48,7 +53,7 @@ cordelle: I'll just go home.
 durai: YOUNG LADY! THAT'S...
 durai: MR BREADSWORTH DOESN'T APPROVE OF ALL THAT!
 durai: Ugh.
-game: Durai enters
+join durai (Mascot) right
 durai: ...
 leave customer
 game: Cordelle could only handle about two hours of her shift today, and then she had to leave. Durai just moped around after that. Bad shift.

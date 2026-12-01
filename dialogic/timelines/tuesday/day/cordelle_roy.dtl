@@ -12,22 +12,26 @@ else:
 cordelle: If I take the front desk, and you go outside and set up posters and stuff, I think we could really accomplish something.
 cordelle: ...I kind of want to make Oleysa proud.
 roy: Oh, uh... I guess I can go do that now.
+leave roy
 game: time passes
+[signal arg="time_10:00"]
 cordelle: ...
 cordelle: ...
 cordelle: ...
-game: Roy enters
+join roy right
 roy: Yeah, it's not exactly bustling out there.
 cordelle: You could, like... try and get people to come in?
 roy: Oh, fine.
-game: Roy exits
+leave roy
 roy: Come in, if you want...
 game: time passes
+[signal arg="time_13:00"]
 join customer center
 customer: Hi, just these, please.
 cordelle: Okay, that's great! That'll be £2.99! Cash or card? Card? Okay, fantastic! Thank you and have a nice day!
 cordelle: ...
 cordelle: ...
+join roy right
 roy: Any moment, now. I promise they'll start flooding in. My posters were incredible.
 leave customer
 game: They did not start flooding in. Roy made very little effort at advertising. Bad shift.

@@ -18,6 +18,7 @@ else:
 oleysa: In any case, it's left to us to pick up the pieces. I hope that's okay.
 cordelle: Yeah, it's fine. I'll go get started.
 game: time passes
+[signal arg="time_19:00"]
 join customer center
 game: customer enters
 cordelle: Oh, hello! Can I help you?

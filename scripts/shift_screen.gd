@@ -95,7 +95,7 @@ func configure(
 	shift_label.text = "%s Shift" % shift_id.capitalize()
 
 	time_label.text = (
-		"09:00" if shift == GameState.Shift.DAY else "18:00"
+		"08:00" if shift == GameState.Shift.DAY else "18:00"
 	)
 	
 	shop_background.self_modulate = (

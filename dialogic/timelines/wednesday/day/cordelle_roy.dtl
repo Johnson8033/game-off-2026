@@ -1,7 +1,7 @@
-join cordelle left
+
 join roy right
 
-game: Cordelle enters
+join cordelle left
 if Game.has_worked_together("cordelle", "roy"):
 	cordelle: Oh, hey Roy!
 	roy: Morning, Cordelle. We have some super important work today.
@@ -30,6 +30,7 @@ roy: It's a fulfilment form. Durai and Oleysa would be all over this... We're me
 if Game.has_worked_together("cordelle", "roy"):
 	roy: Feel like a little creative writing?
 	game: time passes
+	[signal arg="time_08:40"]
 	cordelle: Oh, ha! That's great. But, I think my arc isn't complete...
 	roy: You've been listening to Durai too much.
 	cordelle: No, no! Write that... Okay, cross out the start. Write that I complained about my life and my job at the start, and then put at the end...
@@ -52,6 +53,7 @@ if Game.has_worked_together("cordelle", "roy"):
 else:
 	roy: I'll just write down some gubbins...
 	roy: ...There. We were enlightened and enriched.
+	[signal arg="time_08:40"]
 	cordelle: Pretty good for 40 minutes.
 	game: They seem a little bored, but they had a nice time together. Good shift.
 

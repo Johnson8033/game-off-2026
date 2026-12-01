@@ -23,6 +23,7 @@ if not Game.has_worked_together("cordelle", "roy"):
 	cordelle: Nothing, really...
 	roy: Suit yourself.
 	game: Time passes
+	[signal arg="time_19:00"]
 else:
 	cordelle: Well, I wanna ask you stuff. Who are you?
 	cordelle: Oleysa's always staring daggers at you, why is that?
@@ -72,6 +73,7 @@ roy: Of course you can. Cordelle, you can leave early. I think I have this under
 cordelle: Oh, okay!
 if Game.has_worked_together("cordelle", "roy"):
 	cordelle: See you soon!
+leave cordelle
 leave customer
 game: Cordelle and Roy had a nice time together. Good shift.
 

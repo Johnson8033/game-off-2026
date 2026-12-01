@@ -17,6 +17,24 @@
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
 &"portraits": {
+"Mascot": {
+"export_overrides": {
+"image": "\"res://assets/characters/mascot.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"MascotHeadless": {
+"export_overrides": {
+"image": "\"res://assets/characters/mascot_headless.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
 "Portrait": {
 "export_overrides": {
 "image": "\"res://assets/characters/durai.png\""

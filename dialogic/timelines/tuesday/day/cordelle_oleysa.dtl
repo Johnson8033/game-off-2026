@@ -14,6 +14,7 @@ cordelle: Umm... There's quite a lot on this. Will it all be necessary?
 oleysa: YES. Look, read over it for a few minutes, and then I'll stick up some signs outside.
 oleysa: The results really will surprise you. We'll have a good time, I promise.
 game: Time passes
+[signal arg="time_10:00"]
 oleysa: CORDELLE! They're coming!
 cordelle: Hm? Oh! Okay!
 join customer center
@@ -23,6 +24,7 @@ oleysa: Cordelle! Watch my hairtie!
 cordelle: That's... £2.50... and, I need to go restock dairy and tinned goods.
 customer: Okay.
 game: Time passes
+[signal arg="time_12:30"]
 cordelle: Ugh...
 oleysa: We're doing great! I'll head outside for a second. Keep watching my hairties.
 cordelle: Oh, gosh.
@@ -44,6 +46,7 @@ customer: Ugh!
 leave customer
 game: customers disappear
 game: time passes
+[signal arg="time_14:30"]
 oleysa: So... Cordelle.
 if Game.has_worked_together("cordelle", "oleysa"):
 	oleysa: You didn't do as well as you did yesterday.

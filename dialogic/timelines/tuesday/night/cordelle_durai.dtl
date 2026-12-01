@@ -1,5 +1,5 @@
 join cordelle left
-join durai right
+join durai (Mascot) right
 
 durai: ...let's go buy BREAD, LET'S go buy bread, let's GO buy bread...
 if Game.has_worked_together("cordelle", "durai"):
@@ -14,7 +14,9 @@ else:
 	durai: You get used to it. I perform more for my soul than for them.
 	cordelle: ...Cool!
 durai: See ya.
+leave durai
 game: time passes
+[signal arg="time_19:00"]
 durai: ...IT SURE MAKES DATING HARD WHEN YOU GREW UP IN SAVINGSLAND... YOU NEVER WANT TO PAY FOR DINNER!
 join customer center
 customer: ...

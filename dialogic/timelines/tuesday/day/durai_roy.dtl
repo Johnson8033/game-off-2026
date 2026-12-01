@@ -1,6 +1,8 @@
-join durai left
+
 join roy right
 
+[signal arg="time_08:10"]
+join durai left
 durai: Hey, Roy!
 durai: Roy!
 durai: ROY!
@@ -15,7 +17,9 @@ roy: Alright...
 durai: So... I'm gonna head out, and start advertising the clearance sale.
 roy: Cool. Sounds good. Yep yep yep.
 durai: Okay.
+leave durai
 game: time passes
+[signal arg="time_13:00"]
 durai: THE CLEARANCE SALE REMINDS ME OF MY HOME VILLAGE IN SAVINGSLAND? WHY DID I LEAVE? WELL, IT'S A PRETTY LONG STORY...
 roy: ...
 join customer center
@@ -36,8 +40,10 @@ roy: So please don't mention it to me anymore.
 game: There are now two customers.
 roy: Gee, okay. Bye.
 game: time passes
+[signal arg="time_15:00"]
 leave customer
 game: The customers leave.
+join durai (Mascot) left
 durai: WHEW! That was a great show today! I'm really happy with how many people came in.
 durai: I hope you haven't been too busy in here!
 roy: Yeah, I, uh... was. Busy.

@@ -8,13 +8,15 @@ oleysa: That's right. We have to run a clearance sale.
 oleysa: So just... sit at the desk. And clearance sell.
 roy: Whatever.
 oleysa: I'll head outside and set up flyers. Just do your job, it's what you get paid for.
+leave oleysa
 game: time passes
+[signal arg="time_13:00"]
 join customer center
 game: A customer enters.
 roy: ...Thank you for coming.
 leave customer
 game: The customers leave.
-game: Oleysa enters
+join oleysa left
 oleysa: ...
 roy: Did that really go well? It kind of felt just like a normal shift.
 oleysa: ...

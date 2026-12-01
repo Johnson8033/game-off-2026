@@ -1,8 +1,8 @@
 join cordelle left
-join durai right
+
 
 cordelle: ...
-game: durai enters
+join durai right
 durai: Oh, hey.
 if not Game.has_worked_together("cordelle", "durai"):
 	durai: Cordelle, right?
