@@ -69,7 +69,7 @@ directories/dtl_directory={
 "wednesday/night/oleysa_roy": "res://dialogic/timelines/wednesday/night/oleysa_roy.dtl"
 }
 layout/style_directory={}
-layout/style_list=[""]
+layout/style_list=[]
 layout/default_style=""
 text/letter_speed=0.01
 text/initial_text_reveal_skippable=true

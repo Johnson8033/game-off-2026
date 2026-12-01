@@ -204,6 +204,7 @@ theme_override_constants/separation = 8
 
 [node name="NameLabel" type="Label" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/DialogueArea/DialogueBox/MarginContainer/VBoxContainer" unique_id=852627326]
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 20
 script = ExtResource("3_rouil")
 hide_when_empty = false
