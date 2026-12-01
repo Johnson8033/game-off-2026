@@ -1,16 +1,11 @@
-join durai leftmost
-join roy right
-update durai left [move_time="0.5"]
 roy: Durai, walking in at 6.15. As usual.
 durai: God, is it that late already? I'm not super eager to get out there. I don't know if I can really, "perform", in this cold weather...
 roy: Doesn't all true art rely on inherent suffering? Your mascot suit is thick. You'll obviously be fine...
-update durai leftmost [move_time="0.5"]
-[wait time="1.0"]
+Durai leaves
 durai: OH, HELLO YOUNG MAN! GEE, YOUR CLOTHES LOOK DIRTY! WHY NOT COME IN AND BUY SOME LAUNDRY DETERGENT?
 durai: AH, SOME GENTLEMEN ON A NIGHT OUT! I KNOW ALL ABOUT NIGHTS OUT - MY FAMILY, BACK IN SAVINGSLAND, USED TO -
 durai: SIR, THAT'S JUST NOT A VERY NICE THING TO SAY. YEAH OF COURSE YOU FIND IT FUNNY.
 durai: UM, YOU THERE, MA'AM! PERHAPS YOU'RE OUT LATE TO GO SEE A MOVIE? WHY NOT COME IN AND BUY SOME POPCORN... UM, OKAY!
-update durai center
 Durai enters
 durai: Gosh... tough crowd out there today.
 roy: Mm. Totally.
@@ -24,9 +19,8 @@ roy: Say, Durai. I heard that Oleysa said it'd be a good idea to list out all ou
 durai: Oleysa said that?!
 durai: She's hardly ever taken an interest to Breadsworth. I guess I could give it a shot!
 durai: See you in a bit, Roy!
-update durai leftmost
+Durai leaves
 durai: GEE, WE HAVE SO MUCH IN STOCK TODAY!
-durai: APPLES... ASPARAGUS... AUBERGINE... AVOCADOS...
-[wait time="1.0"]
+durai: APPLES... ASPARAGUS... AUBERGINE... AVOCADOS... 
 game: Durai's tactic confused passerbies more than anything. Roy seemed to enjoy frustrating him, but Durai didn't bring in the customers like he usually does. Bad shift.
 [signal arg="shift_bad"]

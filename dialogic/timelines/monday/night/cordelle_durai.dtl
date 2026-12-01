@@ -1,9 +1,9 @@
-join cordelle leftmost
+join roy left
+join durai right
+
 cordelle: ...Anyone here?
-join durai rightmost
 cordelle: I'm, um, Cordelle. I'm here for the job.
 durai: .... ...
-update cordelle center
 cordelle: Hello?
 durai: (Oh, come on everybody, it's time to buy bread, it feels like bread time... feels like bread time, yeah...)
 cordelle: Oh, I'm sorry, are you Durai?
@@ -17,12 +17,12 @@ cordelle: That's... okay...
 cordelle: How long is this gonna take?
 durai: Oh, only like half an hour.
 durai: So firstly, the thing you need to understand about me, Candle, is that I have pretty dry skin. Sometimes I get flakey. So basically I kind of like, have this awesome trick...
-[wait time="1.5"]
+Time passes
 durai: Was all that clear?
 cordelle: Totally... I think some customers came in, though, so I was about to j-
 durai: Okay no wait this next part is actually important. I was born in Odessa, Texas.
 durai: Down south, the climate is a little prohibitive of what plants you can grow...
-[wait time="1.5"]
+Time passes
 durai: ...And that's how my uncle met his wife.
 cordelle: Wow... that was a great story.
 cordelle: Long.
