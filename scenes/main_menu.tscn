@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c3jqsayv8lpqi" path="res://scripts/main_menu.gd" id="1_l6cm7"]
 
-[node name="MainMenu" type="Control" unique_id=1260984845 node_paths=PackedStringArray("play_button", "credits_button", "quit_button", "credits_label")]
+[node name="MainMenu" type="Control" unique_id=1260984845 node_paths=PackedStringArray("play_button", "credits_button", "quit_button")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -13,7 +13,6 @@ script = ExtResource("1_l6cm7")
 play_button = NodePath("CenterContainer/VBoxContainer/PlayButton")
 credits_button = NodePath("CenterContainer/VBoxContainer/CreditsButton")
 quit_button = NodePath("CenterContainer/VBoxContainer/QuitButton")
-credits_label = NodePath("CenterContainer/VBoxContainer/CreditsLabel")
 
 [node name="Background" type="ColorRect" parent="." unique_id=482353617]
 layout_mode = 1
@@ -72,9 +71,3 @@ custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
 text = "Quit"
-
-[node name="CreditsLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1596422080]
-visible = false
-layout_mode = 2
-text = "GitHub Game Off 2026"
-horizontal_alignment = 1

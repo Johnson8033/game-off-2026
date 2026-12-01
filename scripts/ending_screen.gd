@@ -19,7 +19,7 @@ func configure(game_state: GameState) -> void:
 
 	if unknown > 0:
 		title_label.text = "All Shifts Completed"
-		title_label.modulate = Color("#704B2B")
+		title_label.add_theme_color_override("font_color", Color("#704B2B"))
 	elif good > bad:
 		title_label.text = "Successful Run!"
 		title_label.add_theme_color_override("font_color", Color("#27755D"))
