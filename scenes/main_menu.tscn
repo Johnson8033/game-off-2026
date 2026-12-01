@@ -115,6 +115,9 @@ theme_override_constants/separation = 16
 [node name="TitleLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1976997170]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.4392157, 0.29411766, 0.16862746, 1)
+theme_override_colors/font_shadow_color = Color(0.7058824, 0.5803922, 0.3764706, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 3
 theme_override_font_sizes/font_size = 72
 text = "SHELF SHIFT"
 horizontal_alignment = 1
