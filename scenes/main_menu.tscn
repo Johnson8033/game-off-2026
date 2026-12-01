@@ -40,14 +40,16 @@ theme_override_constants/separation = 16
 
 [node name="TitleLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1976997170]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.4392157, 0.29411766, 0.16862746, 1)
 theme_override_font_sizes/font_size = 72
-text = "Game Title"
+text = "SHELF SHIFT"
 horizontal_alignment = 1
 
 [node name="SubtitleLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1123013567]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.4392157, 0.38431373, 0.29803923, 1)
 theme_override_font_sizes/font_size = 20
-text = "Subtitle placeholder"
+text = "Four employees. Three days. Six shifts."
 horizontal_alignment = 1
 
 [node name="HSeparator" type="HSeparator" parent="CenterContainer/VBoxContainer" unique_id=552343383]
@@ -57,7 +59,7 @@ layout_mode = 2
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
-text = "Play"
+text = "Start Game"
 
 [node name="CreditsButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1995405601]
 custom_minimum_size = Vector2(0, 50)
@@ -73,11 +75,6 @@ text = "Quit"
 
 [node name="CreditsLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1596422080]
 visible = false
-layout_mode = 2
-text = "GitHub Game Off 2026"
-horizontal_alignment = 1
-
-[node name="FooterLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=572494158]
 layout_mode = 2
 text = "GitHub Game Off 2026"
 horizontal_alignment = 1
