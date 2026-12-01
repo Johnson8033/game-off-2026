@@ -13,8 +13,11 @@ roy: I do something, but it's nothing.
 cordelle: And what's the something?
 roy: Just, something I enjoy.
 cordelle: You could always-
+join customer center
+
 customer: Excuse me, do you stock teabags?
 cordelle: Oh, yeah... they're just over here.
+leave customer
 
 Time passes...
 
