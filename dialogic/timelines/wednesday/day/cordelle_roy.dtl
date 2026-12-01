@@ -1,0 +1,60 @@
+
+join roy right
+
+join cordelle left
+if Game.has_worked_together("cordelle", "roy"):
+	cordelle: Oh, hey Roy!
+	roy: Morning, Cordelle. We have some super important work today.
+else:
+	cordelle: Oh, hi... are you Roy?
+	roy: Yeah. Cordelle, right?
+roy: It's been mandated from up top that we have to sit in the breakroom for at least 40 minutes as a team building exercise.
+roy: Are you interested in that? You won't get in trouble if you don't do it.
+if Game.has_worked_together("cordelle", "roy"):
+	cordelle: Eh, I'm not bothered. We may as well, right?
+	roy: If you say so.
+else:
+	cordelle: Oh... well, we probably should at least try...
+	roy: Suit yourself.
+game: in the breakroom
+roy: So... what do you wanna do now?
+cordelle: Eh... I don't really know.
+cordelle: ...
+cordelle: There's nothing to do in here...
+roy: Yeah, I think people take their breaks outside instead of sipping cold coffee in the closet.
+if Game.has_worked_together("cordelle", "roy"):
+	cordelle: I can't stand coffee. Tastes like dirt.
+	roy: You'll change.
+roy: Oh, hey. Look at this.
+roy: It's a fulfilment form. Durai and Oleysa would be all over this... We're meant to describe how the team building party is going.
+if Game.has_worked_together("cordelle", "roy"):
+	roy: Feel like a little creative writing?
+	game: time passes
+	[signal arg="time_08:40"]
+	cordelle: Oh, ha! That's great. But, I think my arc isn't complete...
+	roy: You've been listening to Durai too much.
+	cordelle: No, no! Write that... Okay, cross out the start. Write that I complained about my life and my job at the start, and then put at the end...
+	roy: ...That you got over it because the team building party was so great!
+	roy: I love this. It provides real narrative closure.
+	roy: God, should I really submit this?
+	cordelle: No. No, definitely not.
+	cordelle: ...
+	roy: ...
+	roy: How about, I just...
+	roy: ...
+	game: Roy rushes to the printer to scan it before Cordelle knows what happened.
+	roy: ...
+	roy: Kahahahahaha!
+	cordelle: ...
+	cordelle: Pfft... Pahahaha. Hah!
+	roy: Ahh...
+	roy: God, I can't wait to see the look on Oleysa's face.
+	game: Cordelle and Roy had a nice time together. Good shift.
+else:
+	roy: I'll just write down some gubbins...
+	roy: ...There. We were enlightened and enriched.
+	[signal arg="time_08:40"]
+	cordelle: Pretty good for 40 minutes.
+	game: They seem a little bored, but they had a nice time together. Good shift.
+
+[signal arg="shift_good"]

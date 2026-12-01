@@ -1,0 +1,68 @@
+join oleysa left
+join roy right
+
+oleysa: Good morning, Roy.
+roy: Oleysa... Hi.
+oleysa: Listen, Roy. I don't want to do this, but corporate says we have to go and do team building in the breakroom.
+oleysa: They said -
+roy: What? They said they'd check if we actually did it?
+roy: They obviously won't...
+oleysa: Look, fine. Do you want to make me go wait in a breakroom by myself? I'd rather have company.
+roy: ...
+roy: Fine...
+game: in the breakroom
+roy: So what do you want to do now?
+oleysa: ...I'd be happy to talk.
+if Game.has_worked_together("oleysa", "roy", "tuesday", "night"):
+	roy: Well... I've been thinking, right?
+	roy: About yesterday.
+	roy: We're both down on our luck. And, like, we've both changed a lot...
+	roy: ...
+	roy: Nevermind.
+	oleysa: No, it's okay. You can finish.
+	roy: No, I don't want to. Because you'll say no.
+	oleysa: Yeah. I probably will.
+	oleysa: Because, ultimately, I haven't changed that much.
+	oleysa: I'm just kind of sad.
+	oleysa: ...
+	roy: No, I get it.
+	roy: I'm sad too. This job sucks.
+	oleysa: Yeah. It sucks.
+	oleysa: ...
+	roy: How about Cordelle? She seems nice.
+	oleysa: She is... She called me yesterday.
+	oleysa: She was late a couple times, and she apologized...
+	oleysa: I don't want her to see me like that. She calls me "Ms Oleysa".
+	roy: Aww.
+	oleysa: Yeah, but I'm not a schoolteacher.
+	roy: ...
+	roy: Hey, didn't you used to lecture?
+	oleysa: Oh, yeah. That's 3 years I'm never getting back, ha ha.
+	roy: Kahahaha...
+	roy: ...
+	roy: Let's get back to work.
+	oleysa: Yeah. Let's.
+else:
+	oleysa: Where have you been? I haven't heard from you in years.
+	oleysa: You're not still working for that guy, are you?
+	oleysa: Thomas?
+	roy: No. I'm not.
+	roy: I quit just a couple weeks ago. It was kind of a mess, and the last thing he did was to send some buff guys to my house and smash all the windows.
+	oleysa: Oh my god, Roy-
+	roy: It's fine. It was a parting gift, right?
+	roy: So I just know that it's all over now.
+	roy: I wanted them double-glazed anyway, and he smashed them for free.
+	roy: That night I started looking for work, and this is the first job I found which doesn't seem to care about where I've been.
+	roy: What's new with you, anyway?
+	oleysa: Nothing, really...
+	roy: Come on. "Nothing, really..." Didn't you used to work at Microsoffit?
+	roy: What became of that? I heard you were swimming in it.
+	oleysa: Oh... there were some layoffs. Do you remember that data breach, a couple years back?
+	oleysa: My department took the fall.
+	roy: ...
+	oleysa: So I'm back at square one. The same as you.
+	oleysa: Beats being at square one alone.
+	roy: ...
+game: Roy and Oleysa had a nice time together. Good shift.
+
+[signal arg="shift_good"]

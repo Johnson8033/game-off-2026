@@ -1,8 +1,13 @@
 [gd_scene format=3 uid="uid://c0e61phvjr377"]
 
 [ext_resource type="Script" uid="uid://c3jqsayv8lpqi" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="Script" uid="uid://gmjott8olb3k" path="res://scripts/animated_button.gd" id="2_ekxnf"]
+[ext_resource type="Texture2D" uid="uid://yqx4e26vrans" path="res://assets/illustrations/cordelle.png" id="2_rtw2f"]
+[ext_resource type="Texture2D" uid="uid://bwterb3sugb4b" path="res://assets/illustrations/durai.png" id="3_oa1go"]
+[ext_resource type="Texture2D" uid="uid://buarhbo6tvqu4" path="res://assets/illustrations/oleysa.png" id="4_tbmy8"]
+[ext_resource type="Texture2D" uid="uid://ce60x0xl20avy" path="res://assets/illustrations/roy.png" id="5_jk1qb"]
 
-[node name="MainMenu" type="Control" unique_id=1260984845 node_paths=PackedStringArray("play_button", "credits_button", "quit_button", "credits_label")]
+[node name="MainMenu" type="Control" unique_id=1260984845 node_paths=PackedStringArray("play_button", "credits_button", "quit_button")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -13,9 +18,9 @@ script = ExtResource("1_l6cm7")
 play_button = NodePath("CenterContainer/VBoxContainer/PlayButton")
 credits_button = NodePath("CenterContainer/VBoxContainer/CreditsButton")
 quit_button = NodePath("CenterContainer/VBoxContainer/QuitButton")
-credits_label = NodePath("CenterContainer/VBoxContainer/CreditsLabel")
 
 [node name="Background" type="ColorRect" parent="." unique_id=482353617]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -23,7 +28,76 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-color = Color(0.51007515, 0.51007515, 0.51007515, 1)
+color = Color(0.9529412, 0.89411765, 0.78039217, 1)
+
+[node name="CharacterArtwork" type="Control" parent="." unique_id=178635435]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Cordelle" type="TextureRect" parent="CharacterArtwork" unique_id=398921536]
+texture_filter = 2
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.1
+anchor_right = 0.15
+anchor_bottom = 0.9
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_rtw2f")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Durai" type="TextureRect" parent="CharacterArtwork" unique_id=2093060019]
+texture_filter = 2
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.15
+anchor_top = 0.1
+anchor_right = 0.3
+anchor_bottom = 0.9
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_oa1go")
+expand_mode = 1
+stretch_mode = 5
+flip_h = true
+
+[node name="Oleysa" type="TextureRect" parent="CharacterArtwork" unique_id=773126225]
+texture_filter = 2
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.7
+anchor_top = 0.1
+anchor_right = 0.85
+anchor_bottom = 0.9
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_tbmy8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Roy" type="TextureRect" parent="CharacterArtwork" unique_id=2129150076]
+texture_filter = 2
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.85
+anchor_top = 0.1
+anchor_right = 1.0
+anchor_bottom = 0.9
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("5_jk1qb")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=1422577483]
 layout_mode = 1
@@ -40,14 +114,19 @@ theme_override_constants/separation = 16
 
 [node name="TitleLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1976997170]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.4392157, 0.29411766, 0.16862746, 1)
+theme_override_colors/font_shadow_color = Color(0.7058824, 0.5803922, 0.3764706, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = 3
 theme_override_font_sizes/font_size = 72
-text = "Game Title"
+text = "SHELF SHIFT"
 horizontal_alignment = 1
 
 [node name="SubtitleLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1123013567]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.4392157, 0.38431373, 0.29803923, 1)
 theme_override_font_sizes/font_size = 20
-text = "Subtitle placeholder"
+text = "Four employees. Three days. Six shifts."
 horizontal_alignment = 1
 
 [node name="HSeparator" type="HSeparator" parent="CenterContainer/VBoxContainer" unique_id=552343383]
@@ -57,27 +136,19 @@ layout_mode = 2
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
-text = "Play"
+text = "Start Game"
+script = ExtResource("2_ekxnf")
 
 [node name="CreditsButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1995405601]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
 text = "Credits"
+script = ExtResource("2_ekxnf")
 
 [node name="QuitButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=502989902]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
 text = "Quit"
-
-[node name="CreditsLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1596422080]
-visible = false
-layout_mode = 2
-text = "GitHub Game Off 2026"
-horizontal_alignment = 1
-
-[node name="FooterLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=572494158]
-layout_mode = 2
-text = "GitHub Game Off 2026"
-horizontal_alignment = 1
+script = ExtResource("2_ekxnf")

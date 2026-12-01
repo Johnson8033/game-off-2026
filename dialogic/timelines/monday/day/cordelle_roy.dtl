@@ -5,6 +5,7 @@ cordelle: ...Oh, hi!! Are you Roy?
 roy: Hi.
 
 An hour passes...
+[signal arg="time_09:00"]
 
 cordelle: So, what do you like, do for fun? Like, outside of work?
 roy: Not much.
@@ -13,10 +14,13 @@ roy: I do something, but it's nothing.
 cordelle: And what's the something?
 roy: Just, something I enjoy.
 cordelle: You could always-
+join customer center
 customer: Excuse me, do you stock teabags?
 cordelle: Oh, yeah... they're just over here.
+leave customer
 
 Time passes...
+[signal arg="time_12:00"]
 
 cordelle: Hi, Roy.
 roy: Hello, Cordelle.

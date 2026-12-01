@@ -11,8 +11,10 @@ var outcome: GameState.ShiftOutcome = GameState.ShiftOutcome.UNKNOWN
 @export var time_label: Label
 @export var shift_label: Label
 @export var progress_label: Label
-@export var employees_label: Label
-@export var performance_label: Label
+@export var employee_portraits: Array[TextureRect]
+@export var employee_name_labels: Array[Label]
+@export var performance_label: RichTextLabel
+@export var shop_background: TextureRect
 
 
 func _ready() -> void:
@@ -93,7 +95,13 @@ func configure(
 	shift_label.text = "%s Shift" % shift_id.capitalize()
 
 	time_label.text = (
-		"09:00" if shift == GameState.Shift.DAY else "18:00"
+		"08:00" if shift == GameState.Shift.DAY else "18:00"
+	)
+	
+	shop_background.self_modulate = (
+		Color.WHITE
+		if shift == GameState.Shift.DAY
+		else Color("#8795B5")
 	)
 
 	progress_label.text = "Day %d / %d" % [
@@ -101,10 +109,12 @@ func configure(
 		GameState.Day.size()
 	]
 
-	employees_label.text = "%s\n%s" % [
-		ids[0].capitalize(),
-		ids[1].capitalize()
-	]
+	for i in range(2):
+		employee_name_labels[i].text = ids[i].capitalize()
+
+		employee_portraits[i].texture = load(
+			"res://assets/portraits/%s.png" % ids[i]
+		) as Texture2D
 
 	status_label.text = "Ready"
 
@@ -115,13 +125,20 @@ func configure(
 
 func update_performance(good: int, bad: int) -> void:
 	performance_label.text = (
-        "Store Performance\n\nGood shifts: %d\nBad shifts: %d"
-		% [good, bad]
+		"Store Performance\n\n"
+		+ "[color=#27755D]Good shifts: %d[/color]\n" % good
+		+ "[color=#B54D35]Bad shifts: %d[/color]" % bad
 	)
 
 
 func _on_dialogic_signal(argument: Variant) -> void:
-	match argument:
+	var event := str(argument)
+
+	if event.begins_with("time_"):
+		time_label.text = event.trim_prefix("time_")
+		return
+
+	match event:
 		"shift_good":
 			outcome = GameState.ShiftOutcome.GOOD
 		"shift_bad":

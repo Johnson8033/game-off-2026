@@ -1,0 +1,52 @@
+join durai left
+join oleysa right
+
+oleysa: Nice to see you Durai. It is looking to be a slow night.
+durai: Cool, I wanted to work on my character backstory a bit more.
+oleysa: Thank you, Durai. Your mascot has really helped profit. I do appreciate the work you do.
+durai: ..Oh. Thank you Oleysa.
+durai: I mean, I know I'm great. But you guys don't really acknowledge it - and, I mean the casting directors don't really savour my talent.
+durai: And I HAVE talent, it's undeniable. They deny it, but, it's undeniable.
+oleysa: I know what it's like to work hard and not be noticed.
+durai: I mean, I don't think you know it as much as I do. But it's nice to know you can relate.
+oleysa: I used to work at Microsoffit, but I got laid off. I feel like I'm just... floating aimlessly now.
+durai: It's not bad to be aimless. Some, many in fact, would argue its worse to swim against the current. That's sometimes what I feel like I'm doing.
+oleysa: … Don't think like that, Durai.
+durai: I try not to. I mean, do I often come off as insecure?
+oleysa: That's a definite no. You're a very confident man.
+durai: See? You've just got to endure the shakes. I'm on my way up. I'm destined to be a star.
+join customer center
+game: customer enters
+game: he lingers in the doorway momentarily, with barely noticeable anxious twitches
+customer: Roy here?
+durai: No, not tonight.
+game: Durai returns to his conversation and ignores the customer
+durai: So, I've been sending my tapes to all the big names, right? But they never get back to me. What am I doing wrong?
+customer: Hey -
+durai: Wait, actually, I can just show you what I do. This is from The Taming of The Shrew. Lucentio, obviously, I'm a heartthrob.
+durai: O Tranio, till I found it to be true,
+durai: I never thought it possible or likely
+durai: But see! while idly I stood looking on,
+durai: I found the effect of love in idleness;
+game: Oleysa deems it necessary to try and serve the customer
+oleysa: How can I help you?
+customer: I have a me-
+durai: No. I'm in the middle of something, can't you see that? Don't interrupt my art.
+durai: ahem. Back in character.
+durai: And now in plainness do confess to thee,
+durai: That art to me as secret and as dear
+durai: As Anna to the Queen of Carthage was
+durai: Tranio, I burn, I pine, I perish, Tranio,
+game: on this line, Durai is incredibly passionate, falling to the ground and making wrenching motions around his heart as his love and adoration for Bianca draws out his soul.
+durai: If I achieve not this young modest girl.
+durai: Counsel me, Tranio, for I know thou canst;
+durai: Assist me, Tranio, for I know thou wilt
+oleysa: Wow, Durai! That was amazing - I don't know this play but the dialogue is beautiful.
+durai: Imagine not knowing Shakespeare. But it's okay, because you know me.
+customer: W-
+durai: So, what am I doing wrong?
+leave customer
+game: The customer begrudgingly leaves, bewildered at the lack of attention given to him.
+game: Durai and Oleysa seem happy to relate, though Durai seems happier to have an audience. He also scared away that strange customer. Good Shift.
+
+[signal arg="shift_good"]

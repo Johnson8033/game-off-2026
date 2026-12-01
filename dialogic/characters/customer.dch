@@ -2,7 +2,7 @@
 "@path": "res://addons/dialogic/Resources/character.gd",
 "@subpath": NodePath(""),
 &"_translation_id": "",
-&"color": Color(0.7529412, 0.7529412, 0.7529412, 1),
+&"color": Color(0.3137255, 0.3529412, 0.36078432, 1),
 &"custom_info": {
 "prefix": "",
 "sound_mood_default": "",
@@ -19,7 +19,7 @@
 &"portraits": {
 "Portrait": {
 "export_overrides": {
-"image": "\"res://assets/character art/placeholder_customer.svg\""
+"image": "\"res://assets/characters/customer.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
@@ -27,5 +27,5 @@
 "scene": ""
 }
 },
-&"scale": 1.0
+&"scale": 5.0
 }

@@ -1,6 +1,5 @@
-join durai center
+
 join cordelle right
-join  center
 durai: HEY EVERYBODY! LET'S GO INSIDE AND BUY MY BREAD!
 durai: ...
 cordelle: Durai? I think there's a homeless guy outside... dancing. And shouting.
@@ -11,6 +10,7 @@ customer: Hey, I love the bread guy. Can I have this bread?
 cordelle: Bread guy...? Um, sure!
 leave customer
 cordelle: ...
+join durai (Mascot) center
 durai: You the new girl?
 cordelle: Yeah! You... work here?
 durai: Do you think I wear this for fun?
@@ -38,6 +38,7 @@ durai: Stars know that they're above everyone else. That's why they're up in the
 cordelle: I think they're up there to guide everyone else, shine their light, etcetera. I'm a glass half-full kind of girl.
 durai: Suit yourself.
 durai: ...
+leave durai
 durai: WAHEY! LET'S BUY BREAD! THERE'S PLENTY BREAD INSIDE!
 Durai usually helps sales. Good shift.
 [signal arg="shift_good"]

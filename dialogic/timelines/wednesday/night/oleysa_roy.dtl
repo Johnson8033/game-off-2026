@@ -1,0 +1,40 @@
+join oleysa left
+join roy right
+
+if not Game.has_worked_together("oleysa", "roy"):
+	roy: Oh.. hi.
+	roy: So what do you want to do now?
+	oleysa: ...I'd be happy to talk.
+	oleysa: Where have you been? I haven't heard from you in years.
+	oleysa: You're not still working for that guy, are you?
+	oleysa: Thomas?
+	roy: No. I'm not.
+	roy: I quit just a couple weeks ago. It was kind of a mess, and the last thing he did was to send some buff guys to my house and smash all the windows.
+	oleysa: Oh my god, Roy-
+	roy: It's fine. It was a parting gift, right?
+	roy: So I just know that it's all over now.
+	roy: I wanted them double-glazed anyway, and he smashed them for free.
+	roy: That night I started looking for work, and this is the first job I found which doesn't seem to care about where I've been.
+roy: What's new with you, anyway?
+join customer center
+game: customer enters
+game: he lingers in the doorway momentarily, with barely noticeable anxious twitches
+game: he approaches the counter with a brutish confidence and stomach-turning smirk
+customer: Roy..... Nice to see you again. Thomas has been wondering about you.
+roy: ... Can I get you anything, Sir?
+customer: Sticking to the script, eh? hahahah eh. Funny, you address me with such respect now.
+oleysa: ...
+roy: Look, Thomas already has everything he needs from me. Why are you here?
+customer: What's wrong with wanting? Can't a guy have more than he needs?
+roy: Just leave.
+customer: Such a turn in tone! You wound me, Roy.
+oleysa: Sir, I'm going to have to ask you to leave.
+customer: No, I won't leave.
+oleysa: Sir.
+game: In one quick movement, the customer pulls out what registers as a black rectangle on feed and rests it against Roy's head.
+game: Boldly, Oleysa grabs his hand and pulls it down, but not before the shot releases.
+game: Roy tumbles to the ground.
+leave customer
+game: ... Bad Shift.
+
+[signal arg="shift_bad"]

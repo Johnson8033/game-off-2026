@@ -1,0 +1,51 @@
+join durai (Mascot) left
+join roy right
+
+durai: ...let's go buy BREAD, LET'S go buy bread, let's GO buy bread...
+roy: Can you keep it down? I'm trying to focus.
+durai: Gee, fine. See you later.
+leave durai
+game: time passes
+[signal arg="time_19:00"]
+durai: ...IT SURE MAKES DATING HARD WHEN YOU GREW UP IN SAVINGSLAND... YOU NEVER WANT TO PAY FOR DINNER!
+join customer center
+customer: ...
+roy: Can I help you?
+customer: Ha, ha ha. You sure can. Hic. Just, uh, these.
+customer: And whatever cans you got.
+customer: ID, ID, ID... It's here somewhere...
+roy: ...
+customer: Oh my god... who's that guy. Hic. Who's that guy. Ahahahaha.
+roy: That's our mascot.
+customer: Ahahaha, that's incredible. That's so good.
+customer: Ahahahaha.
+leave customer
+game: customer leaves
+join customer center
+customer: Hey man I just wanted to
+customer: Hic
+customer: Say that I'm really loving the show and I'm loving what you're doing. Ahahahaha.
+durai: WOW! THANK YOU, YOU'RE SUCH A KIND MAN!
+customer: Like seriously have people ever. Hic. Come up to you and like
+customer: Hic.
+customer: Oh my god what's that suit made of? It's so warm. Hic.
+durai: SUIT? I DON'T KNOW WHAT YOU MEAN, SIR!
+customer: Ahahahaha. "Don't know what you mean." That's so cool.
+customer: Ahahahaha.
+durai: SIR, I'M TRYING TO TELL PEOPLE ABOUT THE WONDERFUL DEALS INSIDE! PLEASE GIVE ME A LITTLE ROOM!
+customer: Listen. I want this suit.
+durai: HEY-
+roy: Oh, wow. Is he finally going to die?
+customer: Aufgh, hic
+durai: YOU GET OFF ME...
+durai: I SAID YOU GET OFF ME!
+roy: Oh!
+durai: YEAH. YEAH! THAT'S WHAT YOU GET!
+game: passerbies applaud Durai
+durai: THANK YOU! THANK YOU EVERYBODY!
+durai: I COULD NEVER PERFORM THAT WELL PHYSICALLY WITHOUT VITAMIN C, D, E SUPPLEMENTS, AVAILABLE INSIDE FOR A REDUCED PRICE!
+durai: THANK YOU!
+leave customer
+game: We sold a lot of vitamin supplements that night. Roy seemed utterly unbothered. Good shift.
+
+[signal arg="shift_good"]

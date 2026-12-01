@@ -1,0 +1,34 @@
+join cordelle left
+join oleysa right
+
+oleysa: Nice to see you, Cordelle. It is looking to be a slow night.
+cordelle: Okay, cool. Are we allowed to work on personal things during downtime or is that unprofessional?
+oleysa: During the day, I would say no as downtime is often short lived and customers expect a higher standard, but the night-time customers don't really care.
+oleysa: What did you want to work on?
+cordelle: Oh, I just have this pop-quiz tomorrow and I figured it wouldn't hurt to do some revision.
+oleysa: You should really be planning structured revision time, you can't only revise on the off-chance we have a slow night.
+cordelle: No, no. I do revise on my own I just thought a little bit extra never hurts?
+oleysa: Oh, yes. Of course. I should have known you're a responsible girl, Cordelle.
+cordelle: Thank you, Miss Odeysa.
+oleysa: There's no need to be so formal. What is the quiz on?
+cordelle: It's just about English Kings really, its for my History class.
+oleysa: Would you like me to help?
+cordelle: Oh, yes please!
+game: some time passes as Odeysa tests Cordelle with flash cards.
+[signal arg="time_19:00"]
+join customer center
+game: customer enters
+oleysa: Hello, Sir! How can we help you today?
+game: the customer scans the room shiftily
+customer: ...Where's Roy?
+oleysa: Roy? Did you agree to meet a friend here?
+customer: Don't play dumb. He works here.
+oleysa: Not tonight, I'm afraid. Would you like me to pass on a message?
+customer: I think I'm plenty capable of passing on my own message.
+game: A bang echoes out, and Cordelle falls to the floor.
+leave customer
+game: The customer leaves.
+game: Odeysa's shocked gasp punctuates the scene.
+game: ... Bad Shift.
+
+[signal arg="shift_bad"]

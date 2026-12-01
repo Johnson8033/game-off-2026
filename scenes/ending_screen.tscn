@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://db66g28x6mais"]
 
 [ext_resource type="Script" uid="uid://bp03wjbyrrrt0" path="res://scripts/ending_screen.gd" id="1_61pod"]
+[ext_resource type="Script" uid="uid://gmjott8olb3k" path="res://scripts/animated_button.gd" id="2_4vp0n"]
 
 [node name="EndingScreen" type="Control" unique_id=37862285 node_paths=PackedStringArray("title_label", "result_label", "restart_button", "main_menu_button")]
 layout_mode = 3
@@ -24,18 +25,28 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1980036840]
+custom_minimum_size = Vector2(420, 0)
 layout_mode = 2
+theme_override_constants/separation = 20
 
 [node name="TitleLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=734454966]
 layout_mode = 2
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
 
 [node name="ResultLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=2049224794]
 layout_mode = 2
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
 
 [node name="RestartButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=484815080]
+custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
-text = "Restart"
+text = "Play Again"
+script = ExtResource("2_4vp0n")
 
 [node name="MainMenuButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1637090893]
+custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 text = "Main Menu"
+script = ExtResource("2_4vp0n")

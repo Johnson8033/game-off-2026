@@ -1,0 +1,61 @@
+join cordelle left
+
+
+[signal arg="time_08:10"]
+join durai right
+if Game.has_worked_together("cordelle", "durai"):
+	cordelle: ...Durai?
+else:
+	cordelle: Um, sorry. Are you Durai?
+	durai: Yeah, that's me.
+durai: Sorry I'm a little late, just reading over my notes for today...
+if Game.has_worked_together("cordelle", "durai"):
+	cordelle: Notes?
+	durai: Yeah, stuff for my character.
+cordelle: Um, well, that's great! But I was reading over Oleysa's bulletin that she left for us, and it seems like we're meant to run a clearance sale today.
+cordelle: So, would you be able to help with that?
+durai: Yeah, yeah yeah yeah of course I can.
+if Game.has_worked_together("cordelle", "durai"):
+	cordelle: It's just, yesterday you kind of didn't help. You just went outside and danced in a massive sweaty costume.
+	durai: Trust me, you'll feel the benefits. It's a passive boon, like in Pokémon.
+	durai: Have you heard of Pokémon?
+cordelle: ...Great! I think it should all start around 1pm.
+leave durai
+game: time passes
+[signal arg="time_13:00"]
+durai: HEY EVERYBODY! MR. BREADSWORTH WANTS TO TELL YOU SOMETHING IMPORTANT!
+durai: IF YOU DON'T COME IN AND ENJOY THESE SALES, YOU'LL REGRET IT!
+if not Game.has_worked_together("cordelle", "durai"):
+	cordelle: Oh, that's what he meant...
+cordelle: ...
+join customer center
+game: A customer enters
+customer: Hey, is the sale still on? Mr Breadsworth said that I have to get these reduced items.
+cordelle: That's, great, but I -
+game: A customer enters
+customer: I'm really worried about missing the sale, can I buy your entire stock of these small jars of pesto?
+cordelle: You won't miss it! But if you could just -
+game: A customer enters
+customer: I think if I can't purchase this small bag of bell peppers in the next 10 seconds, I will actually die.
+game: More time passes. Cordelle is exhausted.
+durai: HEY EVERYBODY! KEEP COMING IN! YOU WOULDN'T WANT TO DISAPPOINT MR BREADSOWRTH!
+cordelle: Oh my god.
+leave cordelle
+game: Cordelle exits
+cordelle: Durai, can you stop for a second?
+cordelle: We're the only ones on the clock today. There are too many customers for me to serve by myself.
+cordelle: Could you not just, come in, and help me out?
+durai: ...HEY YOUNG LADY! I THINK YOU SHOULDN'T TRY AND GET IN THE WAY OF MR BREADSOWRTH!
+durai: MR BREADSOWRTH HAS AN IMPORTANT MISSION! HE HAS TO TELL ALL THE LOVELY PEOPLE ABOUT THE CLEARANCE SALE HAPPENING TODAY!
+cordelle: Okay, Durai. Whatever.
+cordelle: My blood is like 40% coffee by now. I can't keep doing this.
+cordelle: I'll just go home.
+durai: YOUNG LADY! THAT'S...
+durai: MR BREADSWORTH DOESN'T APPROVE OF ALL THAT!
+durai: Ugh.
+join durai (Mascot) right
+durai: ...
+leave customer
+game: Cordelle could only handle about two hours of her shift today, and then she had to leave. Durai just moped around after that. Bad shift.
+
+[signal arg="shift_bad"]

@@ -1,4 +1,4 @@
-join roy left
+join cordelle left
 join durai right
 
 cordelle: ...Anyone here?
@@ -18,11 +18,13 @@ cordelle: How long is this gonna take?
 durai: Oh, only like half an hour.
 durai: So firstly, the thing you need to understand about me, Candle, is that I have pretty dry skin. Sometimes I get flakey. So basically I kind of like, have this awesome trick...
 Time passes
+[signal arg="time_18:30"]
 durai: Was all that clear?
 cordelle: Totally... I think some customers came in, though, so I was about to j-
 durai: Okay no wait this next part is actually important. I was born in Odessa, Texas.
 durai: Down south, the climate is a little prohibitive of what plants you can grow...
 Time passes
+[signal arg="time_20:00"]
 durai: ...And that's how my uncle met his wife.
 cordelle: Wow... that was a great story.
 cordelle: Long.

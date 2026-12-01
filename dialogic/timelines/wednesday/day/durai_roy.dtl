@@ -1,0 +1,44 @@
+join durai left
+join roy right
+
+durai: Oh. You.
+roy: Hi, Durai...
+durai: We actually have a corporate party thing today, so we don't have to work.
+durai: We can just hang out in the breakroom.
+roy: Ugh. I guess you can do that if you want.
+game: in the breakroom. Durai is wearing his Mr Breadsworth costume
+update durai (Mascot)
+durai: Come on everybody, let's go buy bread!
+durai: No, ugh...
+join customer center
+customer: Oh! Excuse me, are you open?
+game: at the till
+game: Durai runs inside, takes off the mascot’s head and attempts to throw it on the ground, but it hits Roy’s foot instead.
+update durai (MascotHeadless)
+roy: OW!
+durai: Oh no, I’m so sorry, Roy!
+roy: Durai, just... relax. How many times have I told you to be careful?
+durai: I didn’t know you were there! I-I mean, I knew you were there, but not that close!
+roy: It’s always those stupid excuses with you...
+customer: Uhm, excuse me, I was wondering if -
+durai: Sir, I'm so extremely sorry. I just ran here and I need a sip of water.
+game: Durai leans forwards to grab a water bottle on the counter behind Roy but also crashes into him in the process. Roy pushes him back angrily and the customer steps back in bewilderment.
+roy: Don’t touch me!
+durai: Ah, sir... Sorry about that. Excuse me a thousand times, but may you repeat what you were asking?
+customer: Yes, I’d like to know if you sold any paracetamol here.
+durai: Hm, I’m sure we do. Let’s see... okay, it’s not here, but...
+roy: Durai, I'll just get it. I don't think you know where it is.
+durai: I can do it myself, thank y -
+game: Roy pushes Durai to the side and hits the bottle by mistake too. The water splashes on the customer.
+durai: Sir. Let me make one thing clear. I am so sorry -
+roy: Kahahahaha, Durai, you moron...
+customer: I can see a box behind you. On the top shelf.
+durai: Oh yeah! Here it is. Anything else you may need?
+customer: Umm, no.
+leave customer
+game: Customer makes payment and leaves.
+roy: ...
+durai: ...You're just mad because I'm a better employee than you.
+game: Both of them are worse employees than the other. Bad shift.
+
+[signal arg="shift_bad"]

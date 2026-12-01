@@ -1,11 +1,12 @@
-join durai left
+
 join oleysa right
 
 durai: HEY EVERYBODY! COME INSIDE FOR GREAT DEALS!
 durai: I SEE YOU TRYING TO IGNORE ME, MA'AM! COME IN FOR SOME GREAT DEALS!
 durai: HEY LITTLE GUY! DO YOU LIKE GREAT SAVINGS ON HOUSEHOLD ITEMS? I SURE DO! NYUK NYUK NYUK!
 oleysa: Ugh.
-Durai enters
+[signal arg="time_09:00"]
+join durai (Mascot) left
 durai: "Do you like... great savings", eh... "Do you like, deep discounts", I don't know...
 durai: Hey, Oley!
 oleysa: Hm. No Oley works here, I'm afraid. No idea who you mean.
@@ -28,7 +29,8 @@ durai: £23.19.
 oleysa: See, that's why we have you out there. Not to touch people's hearts.
 durai: ...
 durai: You... will never understand me.
-Durai leaves
+[signal arg="time_12:00"]
+leave durai
 durai: HEY EVERYBODY! HEAR ABOUT THE STORY OF THE ARTIST WHO FELL INTO HIS OWN CREATION!
 durai: LEGEND SAYS IF YOU BUY MY BREAD, HE MIGHT GET OUT!
 durai: I SEE YOU TRYING TO IGNORE ME! PLEASE, I REALLY NEED YOU TO JUST COME IN.

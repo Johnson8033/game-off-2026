@@ -1,0 +1,48 @@
+join cordelle left
+
+
+cordelle: ...
+join durai right
+durai: Oh, hey.
+if not Game.has_worked_together("cordelle", "durai"):
+	durai: Cordelle, right?
+	cordelle: Yeah. You're Durai!
+	durai: I am. Anyway - Cordelle -
+else:
+	cordelle: Hi, Durai.
+	cordelle: What's new.
+durai: We have the day off work... kinda.
+durai: We have to do a corporate team building exercise.
+durai: By which I mean, we have to have a party in the breakroom.
+cordelle: ..? Why?
+if not Game.has_worked_together("cordelle", "durai"):
+	cordelle: I don't even know you.
+else:
+	cordelle: We've already met.
+durai: Because the men upstairs thought about it and like it.
+durai: Besides, it gives me a chance to show off how good a raconteur I am!
+durai: And I can tell you interesting things about myself. For example, did you know that I've actually never taken improv classes?
+cordelle: Yeah, I could've guessed.
+game: We're in the breakroom now.
+cordelle: ...
+durai: The coffee they have at these always sucks.
+durai: It's just hot water.
+cordelle: ...
+durai: Instant coffee isn't even that expensive. We sell it here...
+cordelle: ...What's your... acting career?
+cordelle: Have you been in any movies?
+durai: They have these little sachets of milk too, like that would make it any better. What a joke.
+durai: HAVE I BEEN IN ANY MOVIES?
+durai: Listen, Cordelle. It is so - so - so - difficult to even get to the point where that word can cross your lips in this industry.
+durai: I don't act because I want some guy to point a camera at me.
+if not Game.has_worked_together("cordelle", "durai"):
+	durai: I. ACT. FOR. MYSELF.
+	cordelle: O-okay...
+else:
+	cordelle: You act for yourself, yeah, I know...
+	durai: I. SURE. DO.
+durai: ...
+cordelle: ...
+game: Durai is not really a people person. Bad shift.
+
+[signal arg="shift_bad"]

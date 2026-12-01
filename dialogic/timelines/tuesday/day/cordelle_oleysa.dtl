@@ -1,0 +1,60 @@
+join cordelle left
+join oleysa right
+
+if Game.has_worked_together("cordelle", "oleysa"):
+	cordelle: Hey, Oleysa!
+	oleysa: Cordelle! Good morning.
+else:
+	cordelle: ...Hi! Oleysa?
+	oleysa: Yes, Oleysa. It's nice to meet you, Cordelle.
+oleysa: We'll be running a clearance sale today. It's very important that you stay focussed.
+oleysa: I've prepared a spreadsheet of colours and secret messages, all so we can keep perfect track of the situation on the shop floor.
+oleysa: For example, if I walk inside and I'm wearing a cyan hairtie, that means dairy products need a restock. Do you understand?
+cordelle: Umm... There's quite a lot on this. Will it all be necessary?
+oleysa: YES. Look, read over it for a few minutes, and then I'll stick up some signs outside.
+oleysa: The results really will surprise you. We'll have a good time, I promise.
+game: Time passes
+[signal arg="time_10:00"]
+oleysa: CORDELLE! They're coming!
+cordelle: Hm? Oh! Okay!
+join customer center
+customer: Just these, please...
+cordelle: Sure... that'll be-
+oleysa: Cordelle! Watch my hairtie!
+cordelle: That's... £2.50... and, I need to go restock dairy and tinned goods.
+customer: Okay.
+game: Time passes
+[signal arg="time_12:30"]
+cordelle: Ugh...
+oleysa: We're doing great! I'll head outside for a second. Keep watching my hairties.
+cordelle: Oh, gosh.
+cordelle: ...12.30 already? Wow.
+cordelle: ...Could go for some coffee... But I feel like I should be focussing.
+cordelle: ...On the hairtie.
+oleysa: Cordelle! Did you space out?
+cordelle: Um, n-no!
+oleysa: Cordelle, I've been advertising the tinned goods outside. You've been restocking them, right?
+cordelle: Um, n-n-no...
+game: customer appears
+customer: Hey, I was hoping to buy some tins of beans.
+game: customer appears
+customer: Are the tins of beans over here?
+game: customer appears
+customer: How can I have beans on toast if I don't have any beans?
+cordelle: Um, I'm, um, very sorry. There are more in the back, if you could just wait for a...
+customer: Ugh!
+leave customer
+game: customers disappear
+game: time passes
+[signal arg="time_14:30"]
+oleysa: So... Cordelle.
+if Game.has_worked_together("cordelle", "oleysa"):
+	oleysa: You didn't do as well as you did yesterday.
+oleysa: You need to focus more, alright?
+if not Game.has_worked_together("cordelle", "oleysa"):
+	oleysa: That will serve you well in this job.
+cordelle: I'm really sorry, Ms Oleysa. I'll do better tomorrow.
+oleysa: I hope so.
+game: Seems like Oleysa doesn't really plan for human error under pressure. Bad shift.
+
+[signal arg="shift_bad"]

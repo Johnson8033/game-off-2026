@@ -3,17 +3,24 @@
 [ext_resource type="Script" uid="uid://d3j2og8et4yew" path="res://scripts/shift_screen.gd" id="1_u2nxn"]
 [ext_resource type="Resource" uid="uid://caq5bml66n7wm" path="res://dialogic/timelines/monday/day/cordelle_roy.dtl" id="2_r222v"]
 [ext_resource type="Script" uid="uid://d0ptqnbudhkyj" path="res://addons/dialogic/Modules/Character/node_portrait_container.gd" id="3_37jfs"]
+[ext_resource type="Texture2D" uid="uid://cnudlgucp1hic" path="res://assets/backgrounds/shop.png" id="3_jls2e"]
 [ext_resource type="Script" uid="uid://bak74s0kcr0ao" path="res://addons/dialogic/Modules/Text/node_name_label.gd" id="3_rouil"]
 [ext_resource type="Script" uid="uid://drhfq6rmdeuri" path="res://addons/dialogic/Modules/Text/node_dialog_text.gd" id="4_37jfs"]
+[ext_resource type="Script" uid="uid://gmjott8olb3k" path="res://scripts/animated_button.gd" id="7_044k2"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rouil"]
-bg_color = Color(0.13725491, 0.13725491, 0.13725491, 1)
-corner_radius_top_left = 4
-corner_radius_top_right = 4
-corner_radius_bottom_right = 4
-corner_radius_bottom_left = 4
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rtw2f"]
+bg_color = Color(0.4, 0.3372549, 0.2784314, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.31764707, 0.26666668, 0.21960784, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
 
-[node name="ShiftScreen" type="Control" unique_id=914708762 node_paths=PackedStringArray("status_label", "start_button", "day_label", "time_label", "shift_label", "progress_label", "employees_label", "performance_label")]
+[node name="ShiftScreen" type="Control" unique_id=914708762 node_paths=PackedStringArray("status_label", "start_button", "day_label", "time_label", "shift_label", "progress_label", "employee_portraits", "employee_name_labels", "performance_label", "shop_background")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -28,8 +35,10 @@ day_label = NodePath("MarginContainer/HBoxContainer/ClockPanel/MarginContainer/V
 time_label = NodePath("MarginContainer/HBoxContainer/ClockPanel/MarginContainer/VBoxContainer/TimeLabel")
 shift_label = NodePath("MarginContainer/HBoxContainer/ClockPanel/MarginContainer/VBoxContainer/ShiftLabel")
 progress_label = NodePath("MarginContainer/HBoxContainer/ClockPanel/MarginContainer/VBoxContainer/ProgressLabel")
-employees_label = NodePath("MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/EmployeesLabel")
+employee_portraits = [NodePath("MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee1/Portrait"), NodePath("MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee2/Portrait")]
+employee_name_labels = [NodePath("MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee1/NameLabel"), NodePath("MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee2/Namelabel")]
 performance_label = NodePath("MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/PerformanceLabel")
+shop_background = NodePath("MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/ShopBackground")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=291944181]
 layout_mode = 1
@@ -66,8 +75,14 @@ theme_override_constants/separation = 12
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
 
+[node name="ShiftStartLabel" type="Label" parent="MarginContainer/HBoxContainer/ClockPanel/MarginContainer/VBoxContainer" unique_id=53845205]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4392157, 0.38431373, 0.29803923, 1)
+text = "Current Time"
+
 [node name="TimeLabel" type="Label" parent="MarginContainer/HBoxContainer/ClockPanel/MarginContainer/VBoxContainer" unique_id=469111944]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.15294118, 0.45882353, 0.3647059, 1)
 theme_override_font_sizes/font_size = 48
 text = "9:00"
 horizontal_alignment = 1
@@ -78,28 +93,39 @@ theme_override_font_sizes/font_size = 24
 
 [node name="ProgressLabel" type="Label" parent="MarginContainer/HBoxContainer/ClockPanel/MarginContainer/VBoxContainer" unique_id=1509745667]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.4392157, 0.38431373, 0.29803923, 1)
 theme_override_font_sizes/font_size = 18
 
 [node name="CCTVPanel" type="PanelContainer" parent="MarginContainer/HBoxContainer" unique_id=2048247054]
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_stretch_ratio = 2.5
+size_flags_stretch_ratio = 3.5
+theme_override_styles/panel = SubResource("StyleBoxFlat_rtw2f")
 
 [node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer/CCTVPanel" unique_id=1119541252]
 layout_mode = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
 
 [node name="CCTVContent" type="Control" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer" unique_id=910717678]
 clip_contents = true
 layout_mode = 2
 
-[node name="ColorRect" type="ColorRect" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent" unique_id=73095677]
+[node name="ShopBackground" type="TextureRect" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent" unique_id=261188092]
+texture_filter = 1
 layout_mode = 1
-anchors_preset = 15
+anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_bottom = -168.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.4525857, 0.4525857, 0.4525857, 1)
+mouse_filter = 2
+texture = ExtResource("3_jls2e")
+expand_mode = 1
+stretch_mode = 6
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent" unique_id=1308568909]
 layout_mode = 1
@@ -117,7 +143,7 @@ size_flags_vertical = 3
 [node name="LeftmostPosition" type="Control" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/PortraitArea" unique_id=2133006512]
 layout_mode = 1
 anchor_right = 0.2
-anchor_bottom = 1.0
+anchor_bottom = 0.85
 size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("3_37jfs")
@@ -129,7 +155,7 @@ metadata/_custom_type_script = "uid://d0ptqnbudhkyj"
 layout_mode = 1
 anchor_left = 0.2
 anchor_right = 0.4
-anchor_bottom = 1.0
+anchor_bottom = 0.85
 size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("3_37jfs")
@@ -141,7 +167,7 @@ metadata/_custom_type_script = "uid://d0ptqnbudhkyj"
 layout_mode = 1
 anchor_left = 0.4
 anchor_right = 0.6
-anchor_bottom = 1.0
+anchor_bottom = 0.85
 size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("3_37jfs")
@@ -153,7 +179,7 @@ metadata/_custom_type_script = "uid://d0ptqnbudhkyj"
 layout_mode = 1
 anchor_left = 0.6
 anchor_right = 0.8
-anchor_bottom = 1.0
+anchor_bottom = 0.85
 size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("3_37jfs")
@@ -165,7 +191,7 @@ metadata/_custom_type_script = "uid://d0ptqnbudhkyj"
 layout_mode = 1
 anchor_left = 0.8
 anchor_right = 1.0
-anchor_bottom = 1.0
+anchor_bottom = 0.85
 size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("3_37jfs")
@@ -185,26 +211,45 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/DialogueArea/DialogueBox" unique_id=753179768]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/DialogueArea/DialogueBox" unique_id=859717721]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/DialogueArea/DialogueBox/MarginContainer" unique_id=753179768]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="NameLabel" type="Label" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/DialogueArea/DialogueBox/VBoxContainer" unique_id=852627326]
+[node name="NameLabel" type="Label" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/DialogueArea/DialogueBox/MarginContainer/VBoxContainer" unique_id=852627326]
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 20
 script = ExtResource("3_rouil")
 hide_when_empty = false
 metadata/_custom_type_script = "uid://bak74s0kcr0ao"
 
-[node name="DailogText" type="RichTextLabel" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/DialogueArea/DialogueBox/VBoxContainer" unique_id=1495475194 node_paths=PackedStringArray("textbox_root")]
+[node name="DailogText" type="RichTextLabel" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent/VBoxContainer/DialogueArea/DialogueBox/MarginContainer/VBoxContainer" unique_id=1495475194 node_paths=PackedStringArray("textbox_root")]
 custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_styles/normal = SubResource("StyleBoxFlat_rouil")
 scroll_active = false
 script = ExtResource("4_37jfs")
-textbox_root = NodePath("../..")
+textbox_root = NodePath("../../..")
 metadata/_custom_type_script = "uid://drhfq6rmdeuri"
+
+[node name="CameraLabel" type="Label" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent" unique_id=1863206088]
+layout_mode = 1
+offset_left = 12.0
+offset_top = 12.0
+offset_right = 173.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.1882353, 0.23529412, 0.21176471, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 16
+text = "● CAM 01 — LIVE"
 
 [node name="InfoPanel" type="PanelContainer" parent="MarginContainer/HBoxContainer" unique_id=1581364783]
 layout_mode = 2
@@ -227,16 +272,46 @@ theme_override_font_sizes/font_size = 26
 text = "On Duty"
 horizontal_alignment = 1
 
-[node name="EmployeesLabel" type="Label" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=149591676]
+[node name="Employee1" type="HBoxContainer" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=1513661067]
 layout_mode = 2
-theme_override_font_sizes/font_size = 22
+
+[node name="Portrait" type="TextureRect" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee1" unique_id=1194031981]
+texture_filter = 1
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NameLabel" type="Label" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee1" unique_id=1026152470]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+vertical_alignment = 1
+
+[node name="Employee2" type="HBoxContainer" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=688770701]
+layout_mode = 2
+
+[node name="Portrait" type="TextureRect" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee2" unique_id=1802268436]
+texture_filter = 1
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Namelabel" type="Label" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer/Employee2" unique_id=1865810002]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+vertical_alignment = 1
 
 [node name="HSeparator" type="HSeparator" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=2080496580]
 layout_mode = 2
 
-[node name="PerformanceLabel" type="Label" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=1135325098]
+[node name="PerformanceLabel" type="RichTextLabel" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=1021652042]
 layout_mode = 2
-theme_override_font_sizes/font_size = 18
+bbcode_enabled = true
+fit_content = true
+scroll_active = false
 
 [node name="HSeparator2" type="HSeparator" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=163035631]
 layout_mode = 2
@@ -252,3 +327,14 @@ custom_minimum_size = Vector2(0, 48)
 layout_mode = 2
 theme_override_font_sizes/font_size = 20
 text = "Start Shift"
+script = ExtResource("7_044k2")
+
+[node name="TipLabel" type="Label" parent="MarginContainer/HBoxContainer/InfoPanel/MarginContainer/VBoxContainer" unique_id=2074040998]
+custom_minimum_size = Vector2(160, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4392157, 0.38431373, 0.29803923, 1)
+theme_override_font_sizes/font_size = 16
+text = "Click or press Space to continue dialogue
+Hold Ctrl to skip"
+horizontal_alignment = 1
+autowrap_mode = 3

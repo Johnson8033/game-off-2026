@@ -1,0 +1,18 @@
+SHELF SHIFT — Artwork Credits
+
+Original character illustrations and pixel portraits:
+Haajra
+
+CCTV employee sprites:
+Pixel-art adaptations of Haajra's original character designs.
+
+Customer sprite and shop environment:
+Kenney (https://kenney.nl)
+
+Asset packs:
+- Roguelike Characters
+- Roguelike Indoors
+- Roguelike Modern City
+
+Kenney assets are licensed under CC0 1.0.
+Original source licenses are included in assets/licenses/.

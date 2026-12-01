@@ -19,15 +19,24 @@ func configure(game_state: GameState) -> void:
 
 	if unknown > 0:
 		title_label.text = "All Shifts Completed"
+		title_label.add_theme_color_override("font_color", Color("#704B2B"))
 	elif good > bad:
-		title_label.text = "Good Ending"
+		title_label.text = "Successful Run!"
+		title_label.add_theme_color_override("font_color", Color("#27755D"))
+	elif good == bad:
+		title_label.text = "Mixed Results"
+		title_label.add_theme_color_override("font_color", Color("#A85A13"))
 	else:
-		title_label.text = "Bad Ending"
+		title_label.text = "A Difficult Week"
+		title_label.add_theme_color_override("font_color", Color("#B54D35"))
 
 	result_label.text = (
-        "Good shifts: %d\nBad shifts: %d\nUnscored shifts: %d"
-		% [good, bad, unknown]
+		"All %d shifts completed.\n\nGood shifts: %d\nBad shifts: %d"
+		% [game_state.shift_history.size(), good, bad]
 	)
+
+	if unknown > 0:
+		result_label.text += "\nUnscored shifts: %d" % unknown
 
 
 func _on_restart_pressed() -> void:
