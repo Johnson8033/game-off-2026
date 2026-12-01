@@ -23,7 +23,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-color = Color(0.0627451, 0.08627451, 0.09803922, 1)
+color = Color(0.9529412, 0.89411765, 0.78039217, 1)
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=1422577483]
 layout_mode = 1

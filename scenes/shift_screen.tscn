@@ -7,13 +7,6 @@
 [ext_resource type="Script" uid="uid://bak74s0kcr0ao" path="res://addons/dialogic/Modules/Text/node_name_label.gd" id="3_rouil"]
 [ext_resource type="Script" uid="uid://drhfq6rmdeuri" path="res://addons/dialogic/Modules/Text/node_dialog_text.gd" id="4_37jfs"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rouil"]
-bg_color = Color(0.13725491, 0.13725491, 0.13725491, 1)
-corner_radius_top_left = 4
-corner_radius_top_right = 4
-corner_radius_bottom_right = 4
-corner_radius_bottom_left = 4
-
 [node name="ShiftScreen" type="Control" unique_id=914708762 node_paths=PackedStringArray("status_label", "start_button", "day_label", "time_label", "shift_label", "progress_label", "employees_label", "performance_label")]
 layout_mode = 3
 anchors_preset = 15
@@ -69,12 +62,12 @@ theme_override_font_sizes/font_size = 24
 
 [node name="ShiftStartLabel" type="Label" parent="MarginContainer/HBoxContainer/ClockPanel/MarginContainer/VBoxContainer" unique_id=53845205]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.5686275, 0.654902, 0.6666667, 1)
+theme_override_colors/font_color = Color(0.4392157, 0.38431373, 0.29803923, 1)
 text = "Shift Start"
 
 [node name="TimeLabel" type="Label" parent="MarginContainer/HBoxContainer/ClockPanel/MarginContainer/VBoxContainer" unique_id=469111944]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.5137255, 0.8745098, 0.74509805, 1)
+theme_override_colors/font_color = Color(0.15294118, 0.45882353, 0.3647059, 1)
 theme_override_font_sizes/font_size = 48
 text = "9:00"
 horizontal_alignment = 1
@@ -85,7 +78,7 @@ theme_override_font_sizes/font_size = 24
 
 [node name="ProgressLabel" type="Label" parent="MarginContainer/HBoxContainer/ClockPanel/MarginContainer/VBoxContainer" unique_id=1509745667]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.5686275, 0.654902, 0.6666667, 1)
+theme_override_colors/font_color = Color(0.4392157, 0.38431373, 0.29803923, 1)
 theme_override_font_sizes/font_size = 18
 
 [node name="CCTVPanel" type="PanelContainer" parent="MarginContainer/HBoxContainer" unique_id=2048247054]
@@ -101,7 +94,6 @@ clip_contents = true
 layout_mode = 2
 
 [node name="ShopBackground" type="TextureRect" parent="MarginContainer/HBoxContainer/CCTVPanel/MarginContainer/CCTVContent" unique_id=261188092]
-self_modulate = Color(0.72156864, 0.76862746, 0.76862746, 1)
 texture_filter = 1
 layout_mode = 1
 anchors_preset = -1
@@ -221,7 +213,6 @@ metadata/_custom_type_script = "uid://bak74s0kcr0ao"
 custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_styles/normal = SubResource("StyleBoxFlat_rouil")
 scroll_active = false
 script = ExtResource("4_37jfs")
 textbox_root = NodePath("../../..")
