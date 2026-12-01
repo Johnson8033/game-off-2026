@@ -34,6 +34,27 @@ horizontal_alignment = 1
 
 [node name="CreditsLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1691274082]
 layout_mode = 2
+text = "Game Design & Programming
+Ander
+
+Narrative & Dialogue
+Sasha and the writing team
+
+Dialogue Integration & Prototyping
+Harry, Kai
+
+Original Character Artwork
+Haajra
+
+Special Thanks
+Zaccie
+
+Pixel Art Assets
+Kenney — kenney.nl (CC0)
+
+Developed using Godot Engine and Dialogic
+
+Made for GitHub Game Off 2026"
 horizontal_alignment = 1
 
 [node name="HSeparator" type="HSeparator" parent="CenterContainer/VBoxContainer" unique_id=1963133516]
